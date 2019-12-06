@@ -1,4 +1,4 @@
-# Perfil Profesional de los Autores
+
 <img align="left" src="https://icon-library.net/images/avatar-icon-png/avatar-icon-png-8.jpg" height="150" width="150"/>
 
 >Ingeniero en Informática, egresado de la XXXII Promoción de la UCLA en el año 2002.Mi experiencia laboral ha sido en el 
