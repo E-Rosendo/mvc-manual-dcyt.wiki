@@ -9,8 +9,5 @@ Este patrón es uno de los más usados, en la actualidad se puede encontrar tant
 Escucha los sucesos desencadenados por la vista (u otro origen externo) y ejecuta la reacción apropiada a estos sucesos. En la mayoría de los casos, la reacción es llamar a un método del modelo. Puesto que la vista y el modelo están conectados a través de un mecanismo de notificación, el resultado de esta acción se reflejará automáticamente en la vista.
 
 
-Envía comandos al modelo para actualizar su estado y a la vista correspondiente para cambiar su presentación, pero no es el encargado de manipular los datos ni de generar una salida.
-
-
 La separación que propone MVC por medio de las distintas capas se puede observar a nivel de diseño, ayudando a los diseñadores a identificar los componentes de cada capa y la comunicación que existe con los demás componentes.
 Al separar la presentación, los datos y la lógica de negocio se tiene una idea más clara de lo que necesita la aplicación, se desarrollan los componentes y se establecen las relaciones necesarias. La utilización de MVC permite tener menor acoplamiento, modificando sólo las partes involucradas (se modifica solo lo que se necesita), siendo transparente para las demás.
