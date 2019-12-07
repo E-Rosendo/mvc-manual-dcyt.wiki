@@ -52,3 +52,18 @@ Como pueden observar, se escribio deliberadamente de forma errada la direccion d
 ERROR:  el valor para el dominio d_email viola la restricción «check» «d_email_check»
 SQL state: 23514
 ```
+
+Ahora bien, realizaremos otra muestra, con el e-mail escrito de manera correcta
+```sql
+select cast('javiermendez@cobrafacilya.com' as d_email);
+```
+Para lo cual arroja lo siguiente:
+```sql
+Successfully run. Total query runtime: 74 msec.
+1 rows affected.
+```
+d-email 
+--- |
+character varying(12)|
+javiermendez@cobrafacilya.com|
+1
