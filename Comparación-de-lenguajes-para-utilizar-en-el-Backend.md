@@ -1,5 +1,5 @@
 Los lenguajes considerados para la comparación se listan a continuación:
-
+<p align="center">
 <table align="left">
   <tr>
     <th><a>
@@ -18,3 +18,4 @@ Los lenguajes considerados para la comparación se listan a continuación:
     <td align=center>Golang</td>
   </tr>
 </table>
+
