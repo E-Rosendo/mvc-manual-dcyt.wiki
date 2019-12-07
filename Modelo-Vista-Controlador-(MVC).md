@@ -1,5 +1,5 @@
 ![Esquema MVC](https://miro.medium.com/max/1068/1*stJhKliOuTpX6S2kVuIHNw.png)
-Es un patrón que fue utilizado para construir las interfaces de usuario, siendo la aportación más importante de este patrón la separación de los componentes relacionados con los datos de la aplicación de los componentes de la interfaz de usuario. La separación de las capas permite tener, a nivel de desarrollo, un código más claro, flexible y reusable.
+Es un patrón utilizado para construir las interfaces de usuario, siendo la aportación más importante de este patrón la separación de los componentes relacionados con los datos de la aplicación de los componentes de la interfaz de usuario. La separación de las capas permite tener, a nivel de desarrollo, un código más claro, flexible y reusable.
 
 
 El patrón de arquitectura MVC (Modelo Vista Controlador) es un patrón que define la organización independiente del **Modelo** (Objetos de Negocio), la **Vista** (interfaz con el usuario u otro sistema) y el **Controlador** (controlador del workflow de la aplicación).
