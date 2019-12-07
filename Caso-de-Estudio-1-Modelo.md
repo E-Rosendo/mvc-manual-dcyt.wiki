@@ -88,4 +88,19 @@ El cual arroja el siguiente mensaje de error:
 ERROR:  el valor para el dominio d_ci_rif viola la restricción «check» «d_ci_rif_check»
 SQL state: 23514
 ```
+Puesto que se esta iniciando el valor con la letra T, que no se encuentra en el conjunto de [VEJG].
 
+Ahora mostramos la ejecución del siguiente SQL:
+```sql
+select cast('V1234567890' as d_ci_rif)
+```
+Cuyo resultado es el siguiente:
+```sql
+Successfully run. Total query runtime: 74 msec.
+1 rows affected.
+```
+d_ci_rif 
+--- |
+character varying(10)|
+V1234567890|
+1
