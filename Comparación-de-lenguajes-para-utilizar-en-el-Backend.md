@@ -1,15 +1,15 @@
 Los lenguajes considerados para la comparación se listan a continuación:
 
-<table style="width:100%">
+<table align="left">
   <tr>
     <th><a>
-      <img src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Python-logo-notext.svg" width="250" height="200"/>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Python-logo-notext.svg"/>
     </a></th>
     <th><a>
-      <img src="https://logos-download.com/wp-content/uploads/2017/07/Microsoft_.NET_logo.png" width="300" height="250" />
+      <img src="https://logos-download.com/wp-content/uploads/2017/07/Microsoft_.NET_logo.png" width="104" height="100" />
     </a></th>
     <th><a>
-      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Go_Logo_Aqua.svg/1920px-Go_Logo_Aqua.svg.png" width="400" height="150" />
+      <img src="https://logodix.com/logo/2142689.png" width="150" height="100" />
     </a></th>
   </tr>
   <tr>
