@@ -1,6 +1,6 @@
 * [Home](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki)
 * [Introduccion](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Introduccion)
-* [Objectivos]
+* [Objectivos](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Objetivos)
 * [Perfil de los Autores](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Perfil-Profesional-de-los-Autores)
 * [Casos de Estudio](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Casos-de-Estudio)
   * [Caso 1](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Caso-de-Estudio-1)
