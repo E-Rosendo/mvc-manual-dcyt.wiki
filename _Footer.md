@@ -21,11 +21,22 @@ create table tbempresa
  constraint pk_tbempresa primary key (idemp)
 );
 ```
-Para el trabajo con el trabajo a nivel del Modelo, usaremos el aplicativo pgadmin4, nativo para el uso de este tipo de base de datos, el cual no es limitativo, ya que pueden usar el de su preferencia para trabajar con PostgreSQL.
-Como pueden observar en la definición de la tabla tbempresa, hemos usado tipos de datos personalizados, aprovechando los [Dominios](https://www.postgresql.org/docs/12/domains.html) que nos proporciona PostgreSQL. 
+Para el trabajo a nivel del Modelo, usaremos el aplicativo pgadmin4, nativo para el uso de este tipo de base de datos, el cual no es limitativo, ya que pueden usar el de su preferencia para trabajar con PostgreSQL.
+Como pueden observar en la definición de la tabla **tbempresa**, hemos usado tipos de datos personalizados, aprovechando los [Dominios](https://www.postgresql.org/docs/12/domains.html) que nos proporciona PostgreSQL. 
 En primera instancia haremos mención al tipo d_email, el cual se definió de la siguiente manera:
 ```
 CREATE DOMAIN d_email AS character varying(100)
   CHECK ( value ~ '^[a-zA-Z0-9.!#$%&''*+/=?^_`{|}~-]+@[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?(?:\.[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?)*$' );
 ```
+En este Dominio, hemos definido la validación en la que aprovecharemos para que la BD realice la validación del formato de datos en que debe almacenarse un e-mail, sacando provecho al [Pattern Matching](https://www.postgresql.org/docs/12/functions-matching.html).
 
+Para probar este dominio simularemos la que realizaria el gestor de base de datos, cuando se intente registrar tipo de este dato:
+
+```
+select cast('javiermendezcobrafacilya.com' as d_email);
+```
+Como pueden observar, se escribio deliberadamente de forma errada la direccion de correo obviando el simbolo @, por lo que al ejecutar el anterior SQL, este arrojara el siguiente error:
+```
+ERROR:  el valor para el dominio d_email viola la restricción «check» «d_email_check»
+SQL state: 23514
+```
