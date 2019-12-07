@@ -26,6 +26,9 @@ create table tbempresa
 
 Para el trabajo a nivel del Modelo, usaremos el aplicativo pgadmin4, nativo para el uso de este tipo de base de datos, el cual no es limitativo, ya que pueden usar el de su preferencia para trabajar con PostgreSQL.
 Como pueden observar en la definición de la tabla **tbempresa**, hemos usado tipos de datos personalizados, aprovechando los [Dominios](https://www.postgresql.org/docs/12/domains.html) que nos proporciona PostgreSQL. 
+
+**Dominio d_email**
+
 En primera instancia haremos mención al tipo d_email, el cual se definió de la siguiente manera:
 
 
@@ -33,7 +36,6 @@ En primera instancia haremos mención al tipo d_email, el cual se definió de la
 CREATE DOMAIN d_email AS character varying(100)
   CHECK ( value ~ '^[a-zA-Z0-9.!#$%&''*+/=?^_`{|}~-]+@[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?(?:\.[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?)*$' );
 ```
-
 
 En este Dominio, hemos definido la validación en la que aprovecharemos para que la BD realice la validación del formato de datos en que debe almacenarse un e-mail, sacando provecho al [Pattern Matching](https://www.postgresql.org/docs/12/functions-matching.html).
 
@@ -44,9 +46,7 @@ Para probar este dominio simularemos la que realizaria el gestor de base de dato
 select cast('javiermendezcobrafacilya.com' as d_email);
 ```
 
-
 Como pueden observar, se escribio deliberadamente de forma errada la direccion de correo obviando el simbolo @, por lo que al ejecutar el anterior SQL, este arrojara el siguiente error:
-
 
 ```sql
 ERROR:  el valor para el dominio d_email viola la restricción «check» «d_email_check»
@@ -67,3 +67,12 @@ d-email
 character varying(12)|
 javiermendez@cobrafacilya.com|
 1
+
+**Dominio d_ci_rif**
+
+Para este Dominio, lo definimos de manera que el formato permitido para el campo email de la table tbeempresa, sea por ejemplo: **G457896512**. A continuación le mostramos la definicion del dominio d_ci_rif:
+```sql
+CREATE DOMAIN d_ci_rif  AS character(10)
+  CHECK (upper(VALUE) ~ '^[VEJG]+[0-9]+');
+```
+
