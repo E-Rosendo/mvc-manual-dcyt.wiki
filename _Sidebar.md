@@ -10,7 +10,7 @@
 * [Backend](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Comparación-de-lenguajes-para-utilizar-en-el-Backend)
   * [Análisis FODA](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Analisis-Backend-Framework)
 * [Frontend](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Frontend)
-  * [Análisis FODA](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Frontend)
+  * [Análisis FODA](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Analisis-Frontend-Framework)
 * [Caso 1. CobraFacilYa](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Caso-de-Estudio-1)
   * [Modelo](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Caso-de-Estudio-1-Modelo)
   * [Vista](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Caso-de-Estudio-1-Vista)
