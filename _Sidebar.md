@@ -3,7 +3,7 @@
 * [Objectivos](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Objetivos)
 * [Perfil de los Autores](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Perfil-Profesional-de-los-Autores)
 * [Casos de Estudio](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Casos-de-Estudio)
-  * [Caso 1](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Caso-de-Estudio-1)
+  * [Caso 1. CobraFacilYa](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Caso-de-Estudio-1)
   * [Caso 2](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Caso-de-Estudio-2)
   * [Caso 3](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Caso-de-Estudio-3)
 * [Modelo Vista Controlador](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Modelo-Vista-Controlador-(MVC))
