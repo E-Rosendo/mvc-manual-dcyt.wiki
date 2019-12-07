@@ -2,13 +2,13 @@ Los lenguajes considerados para la comparación se listan a continuación:
 <p align="center">
 <table align="left">
   <tr>
-    <th><a>
+    <th><a href="https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Analisis-Backend-Framework">
       <img src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Python-logo-notext.svg"/>
     </a></th>
-    <th><a>
+    <th><a href="https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Analisis-Backend-Framework">
       <img src="https://logos-download.com/wp-content/uploads/2017/07/Microsoft_.NET_logo.png" width="104" height="100" />
     </a></th>
-    <th><a>
+    <th><a href="https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Analisis-Backend-Framework">
       <img src="https://logodix.com/logo/2142689.png" width="150" height="100" />
     </a></th>
   </tr>
