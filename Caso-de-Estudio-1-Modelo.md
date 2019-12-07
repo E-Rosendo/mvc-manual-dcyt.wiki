@@ -70,9 +70,22 @@ javiermendez@cobrafacilya.com|
 
 **Dominio d_ci_rif**
 
-Para este Dominio, lo definimos de manera que el formato permitido para el campo email de la table tbeempresa, sea por ejemplo: **G457896512**. A continuación le mostramos la definicion del dominio d_ci_rif:
+Para este Dominio, lo definimos de manera que el formato permitido para el campo ci_rif de la table tbeempresa, sea por ejemplo: **G457896512**, donde ademas se validara, que el valor que se desee guardar en este campo, cumpla con las siguientes condiciones:
+1. La primera letra debe comenzar solamente por: V, E, J ó G.
+2. El resto de los campos debe ser solamente numéricos.
+
+  A continuación le mostramos la definición del dominio d_ci_rif:
 ```sql
 CREATE DOMAIN d_ci_rif  AS character(10)
   CHECK (upper(VALUE) ~ '^[VEJG]+[0-9]+');
+```
+En este caso, les demostraremos como se cumple la validación que hace el dominio d_ci_rif, para esto ejecutamos la siguente sentencia:
+```sql
+select cast('T1234567890' as d_ci_rif);
+```
+El cual arroja el siguiente mensaje de error:
+```sql
+ERROR:  el valor para el dominio d_ci_rif viola la restricción «check» «d_ci_rif_check»
+SQL state: 23514
 ```
 
