@@ -1,4 +1,4 @@
-Para esta sección, nos centraremos en el estudio de la tabla **tbempresa **de la aplicación [cobrafacilya.com](http://cobrafacilya.com), la cual la trabajaremos sobre una bd en PostgreSQL 12 y la cual posee la siguiente estructura:
+Para esta sección, nos centraremos en el estudio de la tabla **tbempresa** de la aplicación [cobrafacilya.com](http://cobrafacilya.com), la cual la trabajaremos sobre una bd en PostgreSQL 12 y la cual posee la siguiente estructura:
 
 ```
 create table tbempresa 
@@ -21,4 +21,11 @@ create table tbempresa
  constraint pk_tbempresa primary key (idemp)
 );
 ```
-Para el trabajo con el trabajo a nivel del Modelo, usaremos el aplicativo pgadmin4
+Para el trabajo con el trabajo a nivel del Modelo, usaremos el aplicativo pgadmin4, nativo para el uso de este tipo de base de datos, el cual no es limitativo, ya que pueden usar el de su preferencia para trabajar con PostgreSQL.
+Como pueden observar en la definición de la tabla tbempresa, hemos usado tipos de datos personalizados, aprovechando los [Dominios](https://www.postgresql.org/docs/12/domains.html) que nos proporciona PostgreSQL. 
+En primera instancia haremos mención al tipo d_email, el cual se definió de la siguiente manera:
+```
+CREATE DOMAIN d_email AS character varying(100)
+  CHECK ( value ~ '^[a-zA-Z0-9.!#$%&''*+/=?^_`{|}~-]+@[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?(?:\.[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?)*$' );
+```
+
