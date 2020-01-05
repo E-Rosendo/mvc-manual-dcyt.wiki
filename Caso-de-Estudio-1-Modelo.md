@@ -135,3 +135,8 @@ INSERT 0 1
 
 Query returned successfully in 81 msec.
 ```
+Para el caso, cuando se intente actualizar el campo password sin actualizar a la vez passwordconfirm o viceversa, el resultado de la validacion con el trigger, impedira que se lleve a cabo la actualizacion:
+Ejemplo:
+```sql
+UPDATE tbempresa SET password='nuevovalor123' where idemp=2;
+```
