@@ -91,6 +91,8 @@ CREATE OR REPLACE FUNCTION comparar_passwords() RETURNS TRIGGER AS $comparar_pas
 
        IF (NEW.password=NEW.passwordconfirm) THEN
        		RETURN NEW;
+		ELSEIF (NEW.password <> NEW.passwordconfirm) THEN
+			RETURN NULL;
        END IF;
 	
     ELSEIF (TG_OP = 'DELETE') THEN
@@ -100,6 +102,10 @@ CREATE OR REPLACE FUNCTION comparar_passwords() RETURNS TRIGGER AS $comparar_pas
   END;
 $comparar_passwords$ LANGUAGE plpgsql;
 
+```
+En el ejemplo anterior, se define la función, en la que se realizan las comparaciones de los valores de los campos **password** y **passwordconfirm**, haciendo uso del argumento **NEW** y validando que en las acciones de INSERT ó UPDATE, aseguramos que coincidan los valores de los campos, por lo que devolverá como resultado
+
+```sql
 CREATE TRIGGER comparar_passwords BEFORE INSERT OR UPDATE OR DELETE
     ON tbempresa FOR EACH ROW 
     EXECUTE PROCEDURE comparar_passwords();
