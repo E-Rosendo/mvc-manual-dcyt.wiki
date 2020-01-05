@@ -26,9 +26,9 @@ create table tbempresa
 Para el trabajo a nivel del Modelo, usaremos el aplicativo [PgAdmin 4, Version 4.15](https://www.pgadmin.org/docs/pgadmin4/4.15/index.html), nativo para el uso de esta base de datos, el cual no es limitativo, ya que pueden usar el de su preferencia para trabajar con PostgreSQL.
 Como pueden observar en la definición de la tabla **tbempresa**, hemos usado tipos de datos personalizados, aprovechando los [Dominios](https://www.postgresql.org/docs/12/domains.html) que nos proporciona PostgreSQL. 
 
-El primer tipo de validación a nivel de la base de datos, al que haremos uso sera el uso de [DOMINIOS](https://www.postgresql.org/docs/12/sql-createdomain.html). Un Dominio, es esencialmente un tipo de datos con restricciones opcionales (restricciones en el conjunto de valores permitidos).
+Un Dominio, es esencialmente un tipo de datos con restricciones opcionales (restricciones en el conjunto de valores permitidos).
 
-**Dominio d_ci_rif**
+**Dominio _d_ci_rif_**
 
 Para este Dominio, lo definimos de manera que el formato permitido para el campo ci_rif de la table tbeempresa, sea por ejemplo: **G457896512**, donde ademas se validara, que el valor que se desee guardar en este campo, cumpla con las siguientes condiciones:
 1. La primera letra debe comenzar solamente por: V, E, J ó G.
