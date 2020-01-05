@@ -64,8 +64,17 @@ character varying(10)|
 V1234567890|
 1
 
-**VALIDACION A TRAVES DE TRIGGERS**
+**Validación a traves de Triggers**
 
+PostgreSQL, permite el uso de la funcionalidad de **Triggers** o **Disparadores**. Un disparador no es otra cosa que una acción definida en una tabla de nuestra base de datos y ejecutada automáticamente por una función programada por nosotros. Esta acción se activará, segun la definamos, cuando realicemos un INSERT, un UPDATE ó un DELETE en la susodicha tabla.
+
+Un disparador se puede definir de las siguientes maneras:
+
+Para que ocurra ANTES de cualquier INSERT,UPDATE ó DELETE
+Para que ocurra DESPUES de cualquier INSERT,UPDATE ó DELETE
+Para que se ejecute una sola vez por comando SQL (statement-level trigger)
+Para que se ejecute por cada linea afectada por un comando SQL (row-level trigger)
+Esta es la definición del comando SQL que se puede utilizar para definir un disparador en una tabla.
 
 ```sql
 CREATE OR REPLACE FUNCTION comparar_passwords() RETURNS TRIGGER AS $comparar_passwords$
