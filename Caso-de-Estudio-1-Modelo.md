@@ -63,3 +63,36 @@ d_ci_rif
 character varying(10)|
 V1234567890|
 1
+
+**VALIDACION A TRAVES DE TRIGGERS**
+
+
+
+CREATE OR REPLACE FUNCTION comparar_passwords() RETURNS TRIGGER AS $comparar_passwords$
+  DECLARE
+  BEGIN
+
+    IF (TG_OP = 'INSERT' OR (TG_OP = 'UPDATE')) THEN
+
+       IF (NEW.password=NEW.passwordconfirm) THEN
+       		RETURN NEW;
+       END IF;
+	
+    ELSEIF (TG_OP = 'DELETE') THEN
+       RETURN NULL;
+    
+    END IF;
+  END;
+$comparar_passwords$ LANGUAGE plpgsql;
+
+CREATE TRIGGER comparar_passwords BEFORE INSERT OR UPDATE OR DELETE
+    ON tbempresa FOR EACH ROW 
+    EXECUTE PROCEDURE comparar_passwords();
+
+
+
+insert into tbempresa values(2,'ANGELICA GARCIA','ANGE','BARQUISIMETO','0444-8521458',
+						'0455-9874123','angelicagarcia@cobrofacilya.com','','','014789632145',1,1,
+							'V17852417','mipassword','mipasswor')
+
+
