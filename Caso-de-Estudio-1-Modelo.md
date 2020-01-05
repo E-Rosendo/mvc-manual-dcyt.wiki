@@ -92,11 +92,12 @@ CREATE TRIGGER comparar_passwords BEFORE INSERT OR UPDATE OR DELETE
 ```
 
 ```sql
-insert into tbempresa values(2,'ANGELICA GARCIA','ANGE','BARQUISIMETO','0444-8521458',
-						'0455-9874123','angelicagarcia@cobrofacilya.com','','','014789632145',1,1,
-							'V17852417','mipassword','mipasswor')
+insert into tbempresa values(2,'ANGELICA GARCIA','ANGE','BARQUISIMETO','0444-8521458',						'0455-9874123','angelicagarcia@cobrofacilya.com','','','014789632145',1,1,							'V17852417','mipassword','mipasswor')
 ```
-
+```sql
 ERROR:  la ejecución alcanzó el fin del procedimiento disparador sin encontrar RETURN
 CONTEXT:  función PL/pgSQL comparar_passwords()
 SQL state: 2F005
+```
+```sql
+insert into tbempresa values(2,'ANGELICA GARCIA','ANGE','BARQUISIMETO','0444-8521458',						'0455-9874123','angelicagarcia@cobrofacilya.com','','','014789632145',1,1,							'V17852417','mipassword','mipassword')
