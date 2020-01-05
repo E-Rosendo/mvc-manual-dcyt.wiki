@@ -1,6 +1,5 @@
 Para esta sección, nos centraremos en el estudio de la tabla **tbempresa** de la aplicación [cobrafacilya.com](http://cobrafacilya.com), la cual la trabajaremos sobre una bd en PostgreSQL 12 y la cual posee la siguiente estructura:
 
-
 ```sql
 create table tbempresa 
 (
@@ -22,7 +21,6 @@ create table tbempresa
  constraint pk_tbempresa primary key (idemp)
 );
 ```
-
 Para el trabajo a nivel del Modelo, usaremos el aplicativo [PgAdmin 4, Version 4.15](https://www.pgadmin.org/docs/pgadmin4/4.15/index.html), nativo para el uso de esta base de datos, el cual no es limitativo, ya que pueden usar el de su preferencia para trabajar con PostgreSQL.
 Como pueden observar en la definición de la tabla **tbempresa**, hemos usado tipos de datos personalizados, aprovechando los [Dominios](https://www.postgresql.org/docs/12/domains.html) que nos proporciona PostgreSQL. 
 
