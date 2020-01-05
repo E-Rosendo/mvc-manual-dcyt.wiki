@@ -80,7 +80,7 @@ CREATE TRIGGER nombre { BEFORE | AFTER } { INSERT | UPDATE | DELETE [ OR ... ] }
     ON tabla [ FOR [ EACH ] { ROW | STATEMENT } ]
     EXECUTE PROCEDURE nombre de funcion ( argumentos )
 ```
-Para nuestro caso de estudio, usaremos un Trigger, que valide simplemente que los campos **password** y **passwordconfirm** de la tabla **tbempresa** 
+Para nuestro caso de estudio, usaremos un Trigger, que valide simplemente que los campos **password** y **passwordconfirm** de la tabla **tbempresa** almacenen siempre el mismo valor para un registro determinado, pero este Trigger ejecutara la funcion **comparar_passwords** antes que se ejecuten las acciones INSERT, UPDATE y DELETE
 
 ```sql
 CREATE OR REPLACE FUNCTION comparar_passwords() RETURNS TRIGGER AS $comparar_passwords$
