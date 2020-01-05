@@ -135,7 +135,7 @@ INSERT 0 1
 
 Query returned successfully in 81 msec.
 ```
-Para el caso, cuando se intente actualizar el campo password sin actualizar a la vez passwordconfirm o viceversa, el resultado de la validacion con el trigger, impedira que se lleve a cabo la actualizacion:
+Para el caso, cuando se intente actualizar el campo _password _sin actualizar a la vez _passwordconfirm _o viceversa, el resultado de la validación con el trigger, impedira que se lleve a cabo la actualización:
 Ejemplo:
 ```sql
 UPDATE tbempresa SET password='nuevovalor123' where idemp=2;
@@ -145,4 +145,4 @@ UPDATE 0
 
 Query returned successfully in 72 msec.
 ```
-
+A pesar que en este caso, se intenta cambiar solo el valor del campo _password_, al invocarse el llamado a la función _comparar_passwords _a través del trigger, no se interrumpe la ejecución del comando UPDATE, sino que lo ejecuta 
