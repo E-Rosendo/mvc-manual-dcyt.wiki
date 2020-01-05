@@ -112,16 +112,26 @@ CREATE TRIGGER comparar_passwords BEFORE INSERT OR UPDATE OR DELETE
     EXECUTE PROCEDURE comparar_passwords();
 ```
 
-Para mostrar el resultado del uso del trigger **comparar_passwords**, les mostramos la siguiente sentencia SQL, en la que intentamos insertar 1 registro a la tabla tbempresa:
+Para mostrar el resultado del uso del trigger **comparar_passwords**, les mostramos la siguiente sentencia SQL, en la que intentamos insertar 1 registro a la tabla tbempresa y en donde deliberadamente los valores de los campos **password** y **passwordconfirm** son diferentes:
 ```sql
 insert into tbempresa values(2,'ANGELICA GARCIA','ANGE','BARQUISIMETO','0444-8521458',
 '0455-9874123','angelicagarcia@cobrofacilya.com','','','014789632145',1,1,
 'V17852417','mipassword','mipasswor')
 ```
+Al ejecutarse la sentencia anterior, arroja el siguiente resultado:
 ```sql
 ERROR:  la ejecución alcanzó el fin del procedimiento disparador sin encontrar RETURN
 CONTEXT:  función PL/pgSQL comparar_passwords()
 SQL state: 2F005
 ```
+
+Como la función comparar_passwords devuelve NULL, se detiene el intento de inserción del registro. Ahora bien si modificamos el SQL y colocamos el mismo valor para los campos validados:
 ```sql
 insert into tbempresa values(2,'ANGELICA GARCIA','ANGE','BARQUISIMETO','0444-8521458',						'0455-9874123','angelicagarcia@cobrofacilya.com','','','014789632145',1,1,							'V17852417','mipassword','mipassword')
+```
+Al ejecutar la sentencia obtenemos que se ejecuta satisfactoriamente y se realiza el registro en la tabla tbempresa, ya que se cumple que los campos **password** y **passwordconfirm** coinciden
+```sql
+INSERT 0 1
+
+Query returned successfully in 81 msec.
+```
