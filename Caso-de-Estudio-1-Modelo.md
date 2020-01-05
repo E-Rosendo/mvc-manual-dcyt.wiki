@@ -103,17 +103,20 @@ CREATE OR REPLACE FUNCTION comparar_passwords() RETURNS TRIGGER AS $comparar_pas
 $comparar_passwords$ LANGUAGE plpgsql;
 
 ```
-En el ejemplo anterior, se define la función, en la que se realizan las comparaciones de los valores de los campos **password** y **passwordconfirm**, haciendo uso del argumento **NEW** y validando que en las acciones de INSERT ó UPDATE, aseguramos que coincidan los valores de los campos, por lo que devolverá como resultado
+En el ejemplo anterior, se define la función, a la que se invocara con el uso del trigger, en la que se realizan las comparaciones de los valores de los campos **password** y **passwordconfirm**, haciendo uso del argumento **NEW** y validando que en las acciones de INSERT ó UPDATE, aseguramos que coincidan los valores de los campos, si esto se cumple, la ejecución de la sentencia continuara y se registraran los datos, en caso contrario se detendrá la ejecución y no se guardara ningún dato.
 
+A continuación, se muestra el codigo SQL, donde se crea el disparador:
 ```sql
 CREATE TRIGGER comparar_passwords BEFORE INSERT OR UPDATE OR DELETE
     ON tbempresa FOR EACH ROW 
     EXECUTE PROCEDURE comparar_passwords();
-
 ```
 
+Para mostrar el resultado del uso del trigger **comparar_passwords**, les mostramos la siguiente sentencia SQL, en la que intentamos insertar 1 registro a la tabla tbempresa:
 ```sql
-insert into tbempresa values(2,'ANGELICA GARCIA','ANGE','BARQUISIMETO','0444-8521458',						'0455-9874123','angelicagarcia@cobrofacilya.com','','','014789632145',1,1,							'V17852417','mipassword','mipasswor')
+insert into tbempresa values(2,'ANGELICA GARCIA','ANGE','BARQUISIMETO','0444-8521458',
+'0455-9874123','angelicagarcia@cobrofacilya.com','','','014789632145',1,1,
+'V17852417','mipassword','mipasswor')
 ```
 ```sql
 ERROR:  la ejecución alcanzó el fin del procedimiento disparador sin encontrar RETURN
