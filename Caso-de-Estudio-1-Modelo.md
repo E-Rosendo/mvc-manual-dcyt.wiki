@@ -139,4 +139,10 @@ Para el caso, cuando se intente actualizar el campo password sin actualizar a la
 Ejemplo:
 ```sql
 UPDATE tbempresa SET password='nuevovalor123' where idemp=2;
+
+El resultado seria:
+UPDATE 0
+
+Query returned successfully in 72 msec.
 ```
+
