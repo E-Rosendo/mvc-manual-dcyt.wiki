@@ -63,6 +63,9 @@ character varying(10)|
 V1234567890|
 1
 
+Hay que destacar que lo anterior es una emulación de como manejara la base de datos el no cumplimiento de la restricción definida en el dominio, cuando se intente insertar o actualizar un valor en cualquier campo que se definan como tipo _**d_ci_rif**_.
+
+
 **Validación a través de Triggers**
 
 PostgreSQL, permite el uso de la funcionalidad de **Triggers** o **Disparadores**. Un disparador no es otra cosa que una acción definida en una tabla de nuestra base de datos y ejecutada automáticamente por una función programada por nosotros. Esta acción se activará, según la definamos, cuando realicemos un INSERT, un UPDATE ó un DELETE en alguna tabla.
