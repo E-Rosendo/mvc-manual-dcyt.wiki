@@ -1,0 +1,1 @@
+# Caso de Estudio 2. SIMS - Sales And Inventory Management System
