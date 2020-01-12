@@ -1,3 +1,5 @@
 # Modelo
-Como 
+ 
 En esta sección igualmente usaremos [PgAdmin 4, Version 4.15](https://www.pgadmin.org/docs/pgadmin4/4.15/index.html), como herramienta para el trabajo con el DBMS PostgreSQL Versión 12.
+
+Especificamente, para nuestro caso de estudio con la aplicación [SIMS](https://sales-inventory-management.herokuapp.com/users/login/?next=/), mostraremos como actualizar el campo quantity de la tabla home_inventory
