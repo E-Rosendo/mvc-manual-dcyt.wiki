@@ -1,3 +1,3 @@
 # SIMS - Sales and Inventory Management System
 Es una aplicación que simula la administración de venta e inventario de articulos, manejando información de: Articulos, Proveedores, Ventas e Inventario.
-Esta aplicación fue tomada con _**fines estrictamente educativos **_ del repositorio: [https://github.com/kamatyogesh724/sales-and-inventory-management-system](https://github.com/kamatyogesh724/sales-and-inventory-management-system)., para mostrarles a los lectores la aplicación de la metodologia MVC en este software.
+Esta aplicación fue tomada con **_fines estrictamente educativos_** del repositorio: [https://github.com/kamatyogesh724/sales-and-inventory-management-system](https://github.com/kamatyogesh724/sales-and-inventory-management-system), para mostrarle a los lectores como se aplica la metodologia MVC en este software.
