@@ -1,5 +1,5 @@
 ### Objetivo General
-Proveer al DCyT metodología para el desarrollo de aplicaciones web en la arquitectura MVC.
+Proveer al DCyT, una propuesta de metodología para el desarrollo de aplicaciones web, basada en la arquitectura **Modelo-Vista-Cotrolador** ó **MVC**.
 
 
 ### Objetivos Específicos
