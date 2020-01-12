@@ -4,7 +4,7 @@ Es un patrón utilizado para construir las interfaces de usuario, siendo la apor
 
 El patrón de arquitectura MVC (Modelo Vista Controlador) es un patrón que define la organización independiente del [**Modelo**](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Modelo) (Objetos de Negocio), la [**Vista**](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Vista) (interfaz con el usuario u otro sistema) y el [**Controlador**](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Controlador) (controlador del workflow de la aplicación).
 
-<img src="https://github.com/E-Rosendo/mvc-manual-dcyt/blob/master/Resources/MVC-Esquema.jpg"  width="300" height="252" align="left" alt="https://codingornot.com/mvc-modelo-vista-controlador-que-es-y-para-que-sirve"/>
+<img src="https://github.com/E-Rosendo/mvc-manual-dcyt/blob/master/Resources/MVC-Esquema.jpg"  width="300" height="252" align="left" />
 Este patrón es uno de los más usados, en la actualidad se puede encontrar tanto en pequeños como en grandes sistemas.
 Escucha los sucesos desencadenados por la vista (u otro origen externo) y ejecuta la reacción apropiada a estos sucesos. En la mayoría de los casos, la reacción es llamar a un método del modelo. Puesto que la vista y el modelo están conectados a través de un mecanismo de notificación, el resultado de esta acción se reflejará automáticamente en la vista.
 
