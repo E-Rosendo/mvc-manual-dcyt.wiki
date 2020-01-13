@@ -19,12 +19,12 @@ Los lenguajes considerados para la comparación se listan a continuación:
      </a>
     </td>
     <td align=center>
-    <a href="https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Analisis-Backend-Framework">
+    <a href="https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Analisis-Gestores-Db">
     Oracle
     </a>
     </td>
     <td align=center>
-    <a href="https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Analisis-Backend-Framework">
+    <a href="https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Analisis-Gestores-Db">
     Firebird
     </a>
     </td>
