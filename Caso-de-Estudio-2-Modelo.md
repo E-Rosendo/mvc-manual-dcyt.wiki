@@ -135,13 +135,13 @@ Antes de la ejecución de la función **fnc_registra_despacho**, se muestra el c
 
 <img src="https://github.com/E-Rosendo/mvc-manual-dcyt/blob/master/Resources/transaction_ld1.JPG"/>
 
-Una vez que es ejecutada el llamado de **fnc_registra_despacho** como se indicó anteriormente, cuando esta función pase a la sección de  realizar el registro sobre la tabla **home_transaction_line_detail**, se ejecutara el Trigger **tgr_actualizar_cantidad**, puesto que recuerden que se está realizando una transacción de tipo INSERT.
+Una vez que es ejecutada el llamado de **fnc_registra_despacho** como se indicó anteriormente, cuando esta función pase a la sección de  realizar el registro sobre la tabla **home_transaction_line_detail**, se ejecutara el trigger **tgr_actualizar_cantidad**, puesto que recuerden que se está realizando una transacción de tipo INSERT.
 
 <img src="https://github.com/E-Rosendo/mvc-manual-dcyt/blob/master/Resources/ejecucion_fnc1.JPG" align="left" />
 
 La función retorna el valor TRUE , después de ejecutarse exitosamente.
 
-El campo **quantity** de la tabla **home_inventory** es actualizado, ya que su valor anteriormente era de 150 unidades y como se registró un despacho de 17 unidades, actualiza su valor a 133:
+El campo **quantity** de la tabla **home_inventory** es actualizado con el llamado del trigger **tgr_actualizar_cantidad**, ya que su valor anteriormente era de 150 unidades y como se registró un despacho de 17 unidades, actualiza su valor a 133:
 
 <img src="https://github.com/E-Rosendo/mvc-manual-dcyt/blob/master/Resources/inventory22.JPG" align="left" />
 
