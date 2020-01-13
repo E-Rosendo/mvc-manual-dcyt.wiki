@@ -2,8 +2,8 @@
 
 En la siguiente pantalla se puede observar la vista de registrar una Cuenta en CobraFacilYa.
 
-<img src="../mvc-manual-dcyt/Resources/code-fragments/Img-1.png">
-<img src="../mvc-manual-dcyt/Resources/code-fragments/Img-2.png">
+<img src="https://github.com/E-Rosendo/mvc-manual-dcyt/blob/master/Resources/code-fragments/Img-1.png">
+<img src="https://github.com/E-Rosendo/mvc-manual-dcyt/blob/master/Resources/code-fragments/Img-2.png">
 
 El codigo HTML asociado a dicha vista se puede observar a continuación:
 
