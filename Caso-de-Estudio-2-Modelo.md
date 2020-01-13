@@ -125,10 +125,14 @@ LANGUAGE 'plpgsql' VOLATILE CALLED ON NULL INPUT SECURITY INVOKER;
 ```
 Para el registro de un despacho, la aplicación hará la invocación de la función **fnc_registra_despacho**, de la siguiente forma:
 ```sql
-SELECT fnc_registra_despacho (3,'ABASTO IMPERIAL',17,TRUE,1,1,1,91000,1);
+SELECT fnc_registra_despacho (3,'ABASTO IMPERIAL',17,TRUE,1,1,1,93150,1);
 ```
 Antes de la ejecución de la función **fnc_registra_despacho**, se muestra el contenido de las tablas home_inventory, home_transaction y home_transaction_line_detail:
 
 <img src="https://github.com/E-Rosendo/mvc-manual-dcyt/blob/master/Resources/inventory1.JPG" align="left" />
 <img src="https://github.com/E-Rosendo/mvc-manual-dcyt/blob/master/Resources/transaction1.JPG"/>
 <img src="https://github.com/E-Rosendo/mvc-manual-dcyt/blob/master/Resources/transaction_ld1.JPG"/>
+
+Una vez que es ejecutada el llamado de fnc_registra_despacho como se indicó anteriormente, podemos observar los cambios generados:
+
+
