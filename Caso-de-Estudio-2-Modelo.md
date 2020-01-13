@@ -133,7 +133,7 @@ Antes de la ejecución de la función **fnc_registra_despacho**, se muestra el c
 <img src="https://github.com/E-Rosendo/mvc-manual-dcyt/blob/master/Resources/transaction1.JPG"/>
 <img src="https://github.com/E-Rosendo/mvc-manual-dcyt/blob/master/Resources/transaction_ld1.JPG"/>
 
-Una vez que es ejecutada el llamado de **fnc_registra_despacho **como se indicó anteriormente, podemos observar los cambios generados:
+Una vez que es ejecutada el llamado de **fnc_registra_despacho ** como se indicó anteriormente, podemos observar los cambios generados:
 
 <img src="https://github.com/E-Rosendo/mvc-manual-dcyt/blob/master/Resources/ejecucion_fnc1.JPG" align="left" />
 La función retorna el valor **TRUE**, despues de ejecutarse exitosamente.
@@ -142,7 +142,9 @@ El campo **quantity** de la tabla **home_inventory** es actualizado, ya que su v
 
 <img src="https://github.com/E-Rosendo/mvc-manual-dcyt/blob/master/Resources/inventory22.JPG" align="left" />
 
-<img src="https://github.com/E-Rosendo/mvc-manual-dcyt/blob/master/Resources/transaction2.JPG"/>
+Y se observa la actualización de las tablas de despacho **home_transaction**y **home_transaction_line_detail**
+
+<img src="https://github.com/E-Rosendo/mvc-manual-dcyt/blob/master/Resources/transaction22.JPG"/>
 
 <img src="https://github.com/E-Rosendo/mvc-manual-dcyt/blob/master/Resources/transaction_ld2.JPG"/>
 
