@@ -76,7 +76,7 @@ CREATE TRIGGER tgr_actualizar_cantidad BEFORE INSERT OR UPDATE OR DELETE
     EXECUTE PROCEDURE actualizar_cantidad();
 ```
 
-Y la función asociada a la que hace el llamado el trigger **tgr_actualizar_cantidad** seria:
+Y la función asociada a la que hace el llamado el trigger **tgr_actualizar_cantidad** es la siguiente:
 
 ```sql
 CREATE OR REPLACE FUNCTION actualizar_cantidad() RETURNS TRIGGER AS $actualizar_cantidad$
