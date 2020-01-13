@@ -4,7 +4,7 @@ En la siguiente pantalla se pueden observar la vistas correspondientes a las div
 
 ## Pantalla de Inicio
 
-A continuación se presentan la pantalla de Inicio de **CobroFacilYa**.
+A continuación se presenta la pantalla de Inicio de **CobroFacilYa**.
 
 <img src="https://github.com/E-Rosendo/mvc-manual-dcyt/blob/master/Resources/code-fragments/Home.png">
 
