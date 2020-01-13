@@ -52,7 +52,18 @@ CREATE TABLE public.home_transaction
     CONSTRAINT home_transaction_quantity_r_check CHECK (quantity_r >= 0)
 ) TABLESPACE pg_default;
 ```
-
+* **home_transaction_line_detail:** Almacena los detalles de los despachos realizados.
+```sql
+CREATE TABLE public.home_transaction_line_detail
+(
+    id integer NOT NULL,
+    inventory_id integer NOT NULL,
+    inventory_quantity integer NOT NULL,
+    inventory_price integer NOT NULL,
+    supplier_id integer NOT NULL,
+    CONSTRAINT pk_transaction_ld PRIMARY KEY (id, inventory_id, supplier_id)
+);
+```
 mostraremos como actualizar el campo **quantity** de la tabla **home_inventory** a traves del uso de [Triggers](https://www.postgresql.org/docs/12/sql-createtrigger.html), en sintesis,  nuestro disparador, se encargará de actualizar el campo quantity, esto depende de la acción que se ejecute sobre la tabla **home_transaction_line_detail** ,en sintesis, se evaluará:
 * En caso de INSERT ó UPDATE, el trigger disminuira el valor del campo quantity de la tabla **home_inventory**, de acuerdo al valor del campo **inventory_quantity** que se este insertando ó actualizando.
 * En caso de DELETE, el trigger aumentara el valor del campo quantity en la tabla **home_inventory**, de acuerdo al valor del campo **inventory_quantity** del registro correspondiente que este siendo objeto de eliminación.
