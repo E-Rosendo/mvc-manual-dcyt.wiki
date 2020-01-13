@@ -64,7 +64,7 @@ CREATE TABLE public.home_transaction_line_detail
     CONSTRAINT pk_transaction_ld PRIMARY KEY (id, inventory_id, supplier_id)
 );
 ```
-mostraremos como actualizar el campo **quantity** de la tabla **home_inventory** a traves del uso de [Triggers](https://www.postgresql.org/docs/12/sql-createtrigger.html), en sintesis,  nuestro disparador, se encargará de actualizar el campo quantity, esto depende de la acción que se ejecute sobre la tabla **home_transaction_line_detail** ,en sintesis, se evaluará:
+Nos centraremos en actualizar el campo **quantity** de la tabla **home_inventory** a traves del uso de [Triggers](https://www.postgresql.org/docs/12/sql-createtrigger.html), para esto diseñamos un disparador, que se encargará de actualizar el campo **quantity**, para garantizar que este valor tan importante sea manipulado directamente a través de la aplicación cuando se realicen registros de despachos, por lo que esto dependerá de la acción que se ejecute sobre la tabla **home_transaction_line_detail** ,en sintesis, se evaluará:
 * En caso de INSERT ó UPDATE, el trigger disminuira el valor del campo quantity de la tabla **home_inventory**, de acuerdo al valor del campo **inventory_quantity** que se este insertando ó actualizando.
 * En caso de DELETE, el trigger aumentara el valor del campo quantity en la tabla **home_inventory**, de acuerdo al valor del campo **inventory_quantity** del registro correspondiente que este siendo objeto de eliminación.
 Nuestro trigger estará definido de la siguiente manera:
