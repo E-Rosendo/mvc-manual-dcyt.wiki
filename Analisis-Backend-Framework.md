@@ -2,7 +2,7 @@
 
 ## Python
 
-| | Fortalezas | Debilidades |
+| | **Fortalezas** | **Debilidades** |
 |--|--|--|
 Analisis Interno | <ul> <li> Para los comienzos, Python es increíblemente fácil de usar y aplicar al trabajo.</li> <li> Su increíble lista de bibliotecas como NumPy, Keras, Scikit-learn, Pandas, Tensorflow y SciPy que ayudan a ahorrar tiempo y también reducen el costo del ciclo de desarrollo inicial.</li> <li>Es fácil de leer y también funciona como código fuente de fácil acceso para el sitio web de su empresa. </li><li> Es un lenguaje bastante bueno para los requisitos de su negocio relacionados con la ciencia de datos, el desarrollo de aprendizaje automático, el análisis de datos y la visualización.</li><li> No necesita de compilación, facilita el mantenimiento de su uso, a diferencia de otros lenguajes como Java o C.</li> </ul> | <ul><li>No es un lenguaje web por lo que necesita un framework como django, lo cual pone otra capa al proceso reduciendo considerablemente su rendimiento.</li><li>La **curva de aprendizaje** en el framework web no es tan sencilla.</li><li> Algunas librerías que trae por defecto no son del gusto de amplio de la comunidad, y optan a usar librerías de terceros.</li>
 | | **Oportunidades** | **Amenazas** |
@@ -13,7 +13,7 @@ Analisis Externo | <ul><li> Python es pionero es en el uso de técnicas de scrap
 | | **Fortalezas**| **Debilidades** |
 |--|--|--|
 Analisis Interno | <ul> <li>Ofrece una manera rápida y económica, a la vez que segura y robusta, de desarrollar aplicaciones –o como la misma plataforma las denomina, soluciones– permitiendo una integración más rápida y ágil entre empresas y un acceso más simple y universal a todo tipo de información desde cualquier tipo de dispositivo.</li><li>Sencillez y compatibilidad con diferentes lenguajes de programación.</li><li>Los desarrolladores y los administradores de sistemas pueden configurar el nivel de seguridad, permitiendo a las organizaciones a liberar la necesidad de seguridad, ya que sólo se puede establecer directamente. Hay muchas opciones disponibles, como todo, desde HTTP, XML, TCP / IP y SOAP se puede utilizar para administrar el software en cuestión. -Amplia flexibilidad y escalabilidad.</li></ul> | <ul><li>El código manejado por la CLR suele ser más lento que el código Nativo.</li><li>La migración desde aplicaciones .NET puede ser difícil</li><li>No todas las versiones de .NET Framework son multiplataforma, y te fuerzan a utilizar windows como Sistema operativo principal.</li></ul>
-| | Oportunidades | Amenazas |
+| | **Oportunidades** | **Amenazas** |
 Analisis Externo | <ul><li>Hay un enorme mercado para las aplicaciones en línea y un montón de herramientas para crear de forma rápida</li></ul> | <ul><li>Gran competencia de plataforma Java de Oracle Corporation y a los diversos framework de desarrollo web basados en PHP.</li></ul>
 
 ## GO **(Lang)**
