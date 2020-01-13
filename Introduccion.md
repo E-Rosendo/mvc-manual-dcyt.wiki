@@ -8,10 +8,39 @@ Desde este punto de vista, la tecnología se ha vuelto un aspecto determinante e
 
 De allí, partimos de la creación de un manual en forma de repositorio digital accesible en línea, desde cualquier punto del globo terráqueo y disponible a cualquier hora del día, para así promover medios que fortalezcan el proceso educativo.
 
-La idea de promocionar esta especie de guía práctica es suscitar el uso de un patrón de arquitectura Modelo – Vista – Controlador (MVC), el cual es uno de los más usados en la actualidad y que concede menos corrupción de datos, generando así mayor estabilidad y fiabilidad en las aplicaciones en las que se utilice. Dicha arquitectura escucha los sucesos desencadenados por la vista y ejecuta la reacción apropiada a estos sucesos. 
+La idea de promocionar esta especie de guía práctica es suscitar el uso de metodologías ágiles, particularmente un patrón de arquitectura Modelo – Vista – Controlador (MVC), el cual es uno de los más usados en la actualidad y que concede menos corrupción de datos, generando así mayor estabilidad y fiabilidad en las aplicaciones en las que se utilice. Dicha arquitectura escucha los sucesos desencadenados por la vista y ejecuta la reacción apropiada a estos sucesos. 
 
 La separación que propone MVC es de la presentación, los datos y la lógica de negocio, con lo cual se tiene una idea más clara de lo que necesita la aplicación, se desarrollan los componentes y se establecen las relaciones necesarias.
 
 Esta herramienta dirigida a estudiantes y desarrolladores a través de su aplicación en diferentes casos de estudio proyecta la creación de nuevos paradigmas que procuren mejorar y aprender para construir un proceso de enseñanza y aprendizaje que permitan complementar y exaltar las competencias de los estudiantes en todos sus niveles, como garantes de calidad y excelencia formativa.
 
 La siguiente propuesta se estructura de la siguiente manera:
+
+ 
+**•	Objetivos
+•	Perfil de los Autores
+•	Casos de Estudio
+•	Modelo Vista Controlador
+•	Base de Datos
+•	Ciclo de Desarrollo de Software
+•	Control de Versiones
+•	Backend
+o	Análisis FODA
+•	Frontend
+o	Análisis FODA
+•	Gestores BD
+o	Análisis FODA
+•	Caso 1. CobraFacilYa
+o	Modelo
+o	Vista
+o	Controlador
+•	Caso 2. SIMS
+o	Modelo
+o	Vista
+o	Controlador
+•	Caso 3
+o	Modelo
+o	Vista
+o	Controlador**
+
+# ESTA ÚLTIMA PARTE DE LA ESTRUCTURA DEL MANUAL HAY QUE MEJORARLA, O SI LES PARECE COLOCAMOS AQUÍ LO QUE SERÍA EL "MAPA DEL SITIO" PARA TENER UNA MEJOR DESCRIPCIÓN
