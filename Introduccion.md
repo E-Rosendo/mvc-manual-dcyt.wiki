@@ -12,35 +12,5 @@ La idea de promocionar esta guía práctica, es suscitar el uso de metodologías
 
 La separación que propone MVC de la presentación, los datos y la lógica de negocio, permite tener una idea más clara de lo que necesita cualquier aplicación y permite se desarrollar los componentes y las relaciones necesarias.
 
-Esta herramienta dirigida a estudiantes y desarrolladores a través de su aplicación en diferentes casos de estudio proyecta la creación de nuevos paradigmas que procuren mejorar y aprender para construir un proceso de enseñanza y aprendizaje que permitan complementar y exaltar las competencias de los estudiantes en todos sus niveles, como garantes de calidad y excelencia formativa.
+Esta herramienta dirigida a estudiantes y desarrolladores, proyecta la creación de nuevos paradigmas que procuren mejorar y aprender para construir un proceso de enseñanza y aprendizaje que permitan complementar y exaltar las competencias de los estudiantes en todos sus niveles, como garantes de calidad y excelencia formativa.
 
-La siguiente propuesta se estructura de la siguiente manera:
-
- 
-**•	Objetivos
-•	Perfil de los Autores
-•	Casos de Estudio
-•	Modelo Vista Controlador
-•	Base de Datos
-•	Ciclo de Desarrollo de Software
-•	Control de Versiones
-•	Backend
-o	Análisis FODA
-•	Frontend
-o	Análisis FODA
-•	Gestores BD
-o	Análisis FODA
-•	Caso 1. CobraFacilYa
-o	Modelo
-o	Vista
-o	Controlador
-•	Caso 2. SIMS
-o	Modelo
-o	Vista
-o	Controlador
-•	Caso 3
-o	Modelo
-o	Vista
-o	Controlador**
-
-# ESTA ÚLTIMA PARTE DE LA ESTRUCTURA DEL MANUAL HAY QUE MEJORARLA, O SI LES PARECE COLOCAMOS AQUÍ LO QUE SERÍA EL "MAPA DEL SITIO" PARA TENER UNA MEJOR DESCRIPCIÓN
