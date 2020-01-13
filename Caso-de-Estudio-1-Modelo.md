@@ -1,6 +1,5 @@
 Para esta sección, nos centraremos en el estudio de la tabla **tbempresa** de la aplicación [cobrafacilya.com](http://cobrafacilya.com), la cual la trabajaremos sobre una bd en PostgreSQL 12 y la cual posee la siguiente estructura:
 
-
 ```sql
 create table tbempresa 
 (
@@ -22,53 +21,12 @@ create table tbempresa
  constraint pk_tbempresa primary key (idemp)
 );
 ```
-
-
-Para el trabajo a nivel del Modelo, usaremos el aplicativo pgadmin4, nativo para el uso de este tipo de base de datos, el cual no es limitativo, ya que pueden usar el de su preferencia para trabajar con PostgreSQL.
+Para el trabajo a nivel del Modelo, usaremos el aplicativo [PgAdmin 4, Version 4.15](https://www.pgadmin.org/docs/pgadmin4/4.15/index.html), nativo para el uso de esta base de datos, el cual no es limitativo, ya que pueden usar el de su preferencia para trabajar con PostgreSQL.
 Como pueden observar en la definición de la tabla **tbempresa**, hemos usado tipos de datos personalizados, aprovechando los [Dominios](https://www.postgresql.org/docs/12/domains.html) que nos proporciona PostgreSQL. 
 
-**Dominio d_email**
+Un Dominio, es esencialmente un tipo de datos con restricciones opcionales (restricciones en el conjunto de valores permitidos).
 
-En primera instancia haremos mención al tipo d_email, el cual se definió de la siguiente manera:
-
-
-```sql
-CREATE DOMAIN d_email AS character varying(100)
-  CHECK ( value ~ '^[a-zA-Z0-9.!#$%&''*+/=?^_`{|}~-]+@[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?(?:\.[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?)*$' );
-```
-
-En este Dominio, hemos definido la validación en la que aprovecharemos para que la BD realice la validación del formato de datos en que debe almacenarse un e-mail, sacando provecho al [Pattern Matching](https://www.postgresql.org/docs/12/functions-matching.html).
-
-
-Para probar este dominio simularemos la que realizaria el gestor de base de datos, cuando se intente registrar tipo de este dato:
-
-```sql
-select cast('javiermendezcobrafacilya.com' as d_email);
-```
-
-Como pueden observar, se escribio deliberadamente de forma errada la direccion de correo obviando el simbolo @, por lo que al ejecutar el anterior SQL, este arrojara el siguiente error:
-
-```sql
-ERROR:  el valor para el dominio d_email viola la restricción «check» «d_email_check»
-SQL state: 23514
-```
-
-Ahora bien, realizaremos otra muestra, con el e-mail escrito de manera correcta
-```sql
-select cast('javiermendez@cobrafacilya.com' as d_email);
-```
-Para lo cual arroja lo siguiente:
-```sql
-Successfully run. Total query runtime: 74 msec.
-1 rows affected.
-```
-d-email 
---- |
-character varying(12)|
-javiermendez@cobrafacilya.com|
-1
-
-**Dominio d_ci_rif**
+**Dominio _d_ci_rif_**
 
 Para este Dominio, lo definimos de manera que el formato permitido para el campo ci_rif de la table tbeempresa, sea por ejemplo: **G457896512**, donde ademas se validara, que el valor que se desee guardar en este campo, cumpla con las siguientes condiciones:
 1. La primera letra debe comenzar solamente por: V, E, J ó G.
@@ -104,3 +62,90 @@ d_ci_rif
 character varying(10)|
 V1234567890|
 1
+
+Hay que destacar que lo anterior es una emulación de como manejara la base de datos el no cumplimiento de la restricción definida en el dominio, cuando se intente insertar o actualizar un valor en cualquier campo que se definan como tipo _**d_ci_rif**_.
+
+
+**Validación a través de Triggers**
+
+PostgreSQL, permite el uso de la funcionalidad de **Triggers** o **Disparadores**. Un disparador no es otra cosa que una acción definida en una tabla de nuestra base de datos y ejecutada automáticamente por una función programada por nosotros. Esta acción se activará, según la definamos, cuando realicemos un INSERT, un UPDATE ó un DELETE en alguna tabla.
+
+Un disparador se puede definir de las siguientes maneras:
+
+* Para que ocurra *ANTES* de cualquier INSERT,UPDATE ó DELETE
+* Para que ocurra *DESPUES* de cualquier INSERT,UPDATE ó DELETE
+* Para que se ejecute una sola vez por comando SQL (statement-level trigger)
+* Para que se ejecute por cada linea afectada por un comando SQL (row-level trigger)
+
+Esta es la definición del comando SQL que se puede utilizar para definir un disparador en una tabla.
+```sql
+CREATE TRIGGER nombre { BEFORE | AFTER } { INSERT | UPDATE | DELETE [ OR ... ] }
+    ON tabla [ FOR [ EACH ] { ROW | STATEMENT } ]
+    EXECUTE PROCEDURE nombre de funcion ( argumentos )
+```
+Para nuestro caso de estudio, usaremos un Trigger, que valide simplemente que los campos **password** y **passwordconfirm** de la tabla **tbempresa** almacenen siempre el mismo valor para un registro determinado, pero este Trigger ejecutara la funcion **comparar_passwords** antes que se ejecuten las acciones INSERT, UPDATE y DELETE
+
+```sql
+CREATE OR REPLACE FUNCTION comparar_passwords() RETURNS TRIGGER AS $comparar_passwords$
+  DECLARE
+  BEGIN
+
+    IF (TG_OP = 'INSERT' OR (TG_OP = 'UPDATE')) THEN
+
+       IF (NEW.password=NEW.passwordconfirm) THEN
+       		RETURN NEW;
+		ELSEIF (NEW.password <> NEW.passwordconfirm) THEN
+			RETURN NULL;
+       END IF;
+	
+    ELSEIF (TG_OP = 'DELETE') THEN
+       RETURN NULL;
+    
+    END IF;
+  END;
+$comparar_passwords$ LANGUAGE plpgsql;
+
+```
+En el ejemplo anterior, se define la función, a la que se invocara con el uso del trigger, en la que se realizan las comparaciones de los valores de los campos **password** y **passwordconfirm**, haciendo uso del argumento **NEW** y validando que en las acciones de INSERT ó UPDATE, aseguramos que coincidan los valores de los campos, si esto se cumple, la ejecución de la sentencia continuara y se registraran los datos, en caso contrario se detendrá la ejecución y no se guardara ningún dato.
+
+A continuación, se muestra el codigo SQL, donde se crea el disparador:
+```sql
+CREATE TRIGGER comparar_passwords BEFORE INSERT OR UPDATE OR DELETE
+    ON tbempresa FOR EACH ROW 
+    EXECUTE PROCEDURE comparar_passwords();
+```
+
+Para mostrar el resultado del uso del trigger **comparar_passwords**, les mostramos la siguiente sentencia SQL, en la que intentamos insertar 1 registro a la tabla tbempresa y en donde deliberadamente los valores de los campos **password** y **passwordconfirm** son diferentes:
+```sql
+insert into tbempresa values(2,'ANGELICA GARCIA','ANGE','BARQUISIMETO','0444-8521458',
+'0455-9874123','angelicagarcia@cobrofacilya.com','','','014789632145',1,1,
+'V17852417','mipassword','mipasswor')
+```
+Al ejecutarse la sentencia anterior, arroja el siguiente resultado:
+```sql
+ERROR:  la ejecución alcanzó el fin del procedimiento disparador sin encontrar RETURN
+CONTEXT:  función PL/pgSQL comparar_passwords()
+SQL state: 2F005
+```
+
+Como la función comparar_passwords devuelve NULL, se detiene el intento de inserción del registro. Ahora bien si modificamos el SQL y colocamos el mismo valor para los campos validados:
+```sql
+insert into tbempresa values(2,'ANGELICA GARCIA','ANGE','BARQUISIMETO','0444-8521458',						'0455-9874123','angelicagarcia@cobrofacilya.com','','','014789632145',1,1,							'V17852417','mipassword','mipassword')
+```
+Al ejecutar la sentencia obtenemos que se ejecuta satisfactoriamente y se realiza el registro en la tabla tbempresa, ya que se cumple que los campos **password** y **passwordconfirm** coinciden
+```sql
+INSERT 0 1
+
+Query returned successfully in 81 msec.
+```
+Para el caso, cuando se intente actualizar el campo _password _sin actualizar a la vez _passwordconfirm _o viceversa, el resultado de la validación con el trigger, impedira que se lleve a cabo la actualización:
+Ejemplo:
+```sql
+UPDATE tbempresa SET password='nuevovalor123' where idemp=2;
+
+El resultado seria:
+UPDATE 0
+
+Query returned successfully in 72 msec.
+```
+A pesar que en este caso, se intenta cambiar solo el valor del campo _password_, al invocarse el llamado a la función _comparar_passwords _a través del trigger, no se interrumpe la ejecución del comando UPDATE, sino que lo ejecuta pero no permite la actualizacion de los campos, por eso en el resultado indica **_UPDATE 0_**.

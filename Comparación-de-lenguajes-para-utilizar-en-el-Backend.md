@@ -2,20 +2,32 @@ Los lenguajes considerados para la comparación se listan a continuación:
 <p align="center">
 <table align="left">
   <tr>
-    <th><a href="https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Analisis-Backend-Framework">
+    <th><a href="https://www.python.org" target="_blank">
       <img src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Python-logo-notext.svg"/>
     </a></th>
-    <th><a href="https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Analisis-Backend-Framework">
+    <th><a href="https://docs.microsoft.com/en-us/dotnet/" target="_blank">
       <img src="https://logos-download.com/wp-content/uploads/2017/07/Microsoft_.NET_logo.png" width="104" height="100" />
     </a></th>
-    <th><a href="https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Analisis-Backend-Framework">
+    <th><a href="https://golang.org" target="_blank">
       <img src="https://logodix.com/logo/2142689.png" width="150" height="100" />
     </a></th>
   </tr>
   <tr>
-    <td align=center>Python</td>
-    <td align=center>.Net</td>
-    <td align=center>Golang</td>
+    <td align=center>
+     <a href="https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Analisis-Backend-Framework">
+     Python
+     </a>
+    </td>
+    <td align=center>
+    <a href="https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Analisis-Backend-Framework">
+    .Net
+    </a>
+    </td>
+    <td align=center>
+    <a href="https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Analisis-Backend-Framework">
+    Golang
+    </a>
+    </td>
   </tr>
 </table>
 
