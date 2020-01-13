@@ -95,5 +95,31 @@ CREATE OR REPLACE FUNCTION actualizar_cantidad() RETURNS TRIGGER AS $actualizar_
   END;
 $actualizar_cantidad$ LANGUAGE plpgsql;
 ```
+Ahora para el registro de datos de despachos, el mismo se realizara mediante la llamada a la función **fnc_registra_despacho**:
+```sql
+CREATE OR REPLACE FUNCTION "fnc_registra_despacho" (integer, character varying, integer,boolean,integer,integer,integer,integer,integer) RETURNS boolean AS
+$body$
+DECLARE
+v_id alias for $1;
+v_cust_name alias for $2;
+v_quantity_r alias for $3;
+v_success alias for $4;
+v_pid_id alias for $5;
+v_uid_id alias for $6;
+v_inventory_id alias for $7;
+v_inventory_price alias for $8;
+v_supplier_id alias for $9;
 
+BEGIN
 
+ INSERT INTO public.home_transaction (id,cust_name,quantity_r,success, pid_id,uid_id) 
+VALUES (v_id, v_cust_name,v_quantity_r,v_success, v_pid_id, v_uid_id);
+
+INSERT INTO public.home_transaction_line_detail (id,inventory_id,inventory_quantity,inventory_price, supplier_id) 
+VALUES (v_id,v_inventory_id,v_quantity_r,v_inventory_price, v_supplier_id);
+
+RETURN TRUE;
+END;
+$body$
+LANGUAGE 'plpgsql' VOLATILE CALLED ON NULL INPUT SECURITY INVOKER;
+```
