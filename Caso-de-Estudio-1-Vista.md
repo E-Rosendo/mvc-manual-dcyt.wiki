@@ -1,17 +1,27 @@
 # Vista
 
-En la siguiente pantalla se pueden observar la vistas correspondientes al registra de una Cuenta en CobraFacilYa.
+En la siguiente pantalla se pueden observar la vistas correspondientes a las diversas pantallas desplegadas dentro de el site **CobraFacilYa**.
 
-## Formulario Vacio
+## Pantalla de Inicio
+
+A continuación se presentan la pantalla de Inicio de **CobroFacilYa**.
+
+## Pantalla de Registro
+
+A continuación se presentan las pantallas de Registro de Cuenta.
+
+<img src="https://github.com/E-Rosendo/mvc-manual-dcyt/blob/master/Resources/code-fragments/Home.png">
+
+### Formulario Vacio
 
 <img src="https://github.com/E-Rosendo/mvc-manual-dcyt/blob/master/Resources/code-fragments/Img-1.png">
 <img src="https://github.com/E-Rosendo/mvc-manual-dcyt/blob/master/Resources/code-fragments/img-2.PNG">
 
-## Formulario Lleno
+### Formulario Lleno
 
 <img src="https://github.com/E-Rosendo/mvc-manual-dcyt/blob/master/Resources/code-fragments/Img-3.png">
 
-El codigo HTML asociado a dicha vista se puede observar a continuación:
+El codigo `HTML` asociado a dicha vista se puede observar a continuación:
 
 ```html
 <html lang="es"><head>
