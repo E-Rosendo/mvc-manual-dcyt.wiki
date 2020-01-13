@@ -127,3 +127,9 @@ Para el registro de un despacho, la aplicación hará la invocación de la funci
 ```sql
 SELECT fnc_registra_despacho (2,'HIPER LIDER',30,TRUE,1,1,1,91000,1);
 ```
+
+Arrojando como resultado:
+```sql
+Successfully run. Total query runtime: 84 msec.
+1 rows affected.
+```
