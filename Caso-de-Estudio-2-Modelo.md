@@ -127,14 +127,18 @@ Para el registro de un despacho, la aplicación hará la invocación de la funci
 ```sql
 SELECT fnc_registra_despacho (3,'ABASTO IMPERIAL',17,TRUE,1,1,1,93150,1);
 ```
-Antes de la ejecución de la función **fnc_registra_despacho**, se muestra el contenido de las tablas home_inventory, home_transaction y home_transaction_line_detail:
+Antes de la ejecución de la función **fnc_registra_despacho**, se muestra el contenido de las tablas **home_inventory**, **home_transaction **y **home_transaction_line_detail**:
 
 <img src="https://github.com/E-Rosendo/mvc-manual-dcyt/blob/master/Resources/inventory1.JPG" align="left" />
 <img src="https://github.com/E-Rosendo/mvc-manual-dcyt/blob/master/Resources/transaction1.JPG"/>
 <img src="https://github.com/E-Rosendo/mvc-manual-dcyt/blob/master/Resources/transaction_ld1.JPG"/>
 
-Una vez que es ejecutada el llamado de fnc_registra_despacho como se indicó anteriormente, podemos observar los cambios generados:
+Una vez que es ejecutada el llamado de **fnc_registra_despacho **como se indicó anteriormente, podemos observar los cambios generados:
+
 <img src="https://github.com/E-Rosendo/mvc-manual-dcyt/blob/master/Resources/ejecucion_fnc1.JPG" align="left" />
+La función retorna el valor TRUE, despues de ejecutarse exitosamente.
+
+El campo quantity de la tabla home_inventory es actualizado:
 <img src="https://github.com/E-Rosendo/mvc-manual-dcyt/blob/master/Resources/inventory2.JPG" align="left" />
 <img src="https://github.com/E-Rosendo/mvc-manual-dcyt/blob/master/Resources/transaction2.JPG"/>
 <img src="https://github.com/E-Rosendo/mvc-manual-dcyt/blob/master/Resources/transaction_ld2.JPG"/>
