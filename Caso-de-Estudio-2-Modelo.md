@@ -125,7 +125,7 @@ LANGUAGE 'plpgsql' VOLATILE CALLED ON NULL INPUT SECURITY INVOKER;
 ```
 Para el registro de un despacho, la aplicación hará la invocación de la función **fnc_registra_despacho**, de la siguiente forma:
 ```sql
-SELECT fnc_registra_despacho (2,'HIPER LIDER',30,TRUE,1,1,1,91000,1);
+SELECT fnc_registra_despacho (3,'ABASTO IMPERIAL',17,TRUE,1,1,1,91000,1);
 ```
 
 Arrojando como resultado:
