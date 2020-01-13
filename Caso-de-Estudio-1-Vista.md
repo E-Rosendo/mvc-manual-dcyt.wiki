@@ -4,8 +4,8 @@ En la siguiente pantalla se pueden observar la vistas correspondientes al regist
 
 ## Formulario Vacio
 
-<img src="../mvc-manual-dcyt/Resources/code-fragments/Img-1.png">
-<img src="../mvc-manual-dcyt/Resources/code-fragments/Img-2.png">
+<img src="https://github.com/E-Rosendo/mvc-manual-dcyt/blob/master/Resources/code-fragments/Img-1.png">
+<img src="https://github.com/E-Rosendo/mvc-manual-dcyt/blob/master/Resources/code-fragments/img-2.PNG">
 
 ## Formulario Lleno
 
