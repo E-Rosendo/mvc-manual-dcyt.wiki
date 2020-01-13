@@ -1,5 +1,5 @@
 * [Home](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki)
-* [Prefacio](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki)
+* [Prefacio](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Prefacio)
 * [Introducción](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Introduccion)
 * [Objetivos](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Objetivos)
 * [Perfil de los Autores](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Perfil-Profesional-de-los-Autores)
