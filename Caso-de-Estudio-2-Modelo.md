@@ -52,7 +52,7 @@ CREATE TABLE public.home_transaction
     CONSTRAINT home_transaction_quantity_r_check CHECK (quantity_r >= 0)
 ) TABLESPACE pg_default;
 ```
-* **home_transaction_line_detail:** Almacena los detalles de los despachos realizados.
+* **home_transaction_line_detail:** Almacena los detalles de los despachos realizados, es decir, aquí es donde queda registrado los datos del articulo y la _**cantidad **_ que ha sido despachada.
 ```sql
 CREATE TABLE public.home_transaction_line_detail
 (
@@ -64,11 +64,11 @@ CREATE TABLE public.home_transaction_line_detail
     CONSTRAINT pk_transaction_ld PRIMARY KEY (id, inventory_id, supplier_id)
 );
 ```
-Nos centraremos en actualizar el campo **quantity** de la tabla **home_inventory** a través del uso de [Triggers](https://www.postgresql.org/docs/12/sql-createtrigger.html), para esto diseñamos un disparador, que se encargará de actualizar el campo **quantity**, para garantizar que este valor tan importante sea manipulado directamente desde la aplicación cuando se realicen registros de despachos, por lo que esto dependerá de la acción que se ejecute sobre la tabla **home_transaction_line_detail** ,en síntesis, se evaluará:
+Nos centraremos en actualizar el campo **quantity** de la tabla **home_inventory** para un articulo especifico, a través del uso de [Triggers](https://www.postgresql.org/docs/12/sql-createtrigger.html), para esto diseñamos un disparador, que se encargará de actualizar el campo **quantity**, para garantizar que este valor tan importante sea manipulado directamente desde la aplicación cuando se realicen registros de despachos, por lo que esto dependerá de la acción que se ejecute sobre la tabla **home_transaction_line_detail** ,en síntesis, se evaluará:
 * En caso de INSERT ó UPDATE, el trigger disminuira el valor del campo **quantity** de la tabla **home_inventory**, de acuerdo al valor del campo **inventory_quantity** que se este insertando ó actualizando.
 * En caso de DELETE, el trigger aumentara el valor del campo **quantity** en la tabla **home_inventory**, de acuerdo al valor del campo **inventory_quantity** del registro correspondiente que este siendo objeto de eliminación.
 
-A continuación les mostramos la definición del trigger **tgr_actualizar_cantidad**:
+A continuación les mostramos la definición del trigger **tgr_actualizar_cantidad** que se definió sobre la tabla **home_transaction_line_detail**:
 
 ```sql
 CREATE TRIGGER tgr_actualizar_cantidad BEFORE INSERT OR UPDATE OR DELETE
