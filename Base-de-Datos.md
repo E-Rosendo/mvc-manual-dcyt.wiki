@@ -6,7 +6,7 @@ Una base de datos constituye la representación abstracta de un problema del mun
 Las bases de datos electrónicas contienen información relacionada que se encuentra agrupada o estructurada en una computadora. La idea central de una base de datos es la organización. Siendo de gran utilidad para resguardar información valiosa y acceder a la misma de manera rápida y precisa.
 
 ## Bases de Datos Relacionales
-<img src="https://github.com/E-Rosendo/mvc-manual-dcyt/blob/master/Resources/BD4.png"/>
+<img src="https://github.com/E-Rosendo/mvc-manual-dcyt/blob/master/Resources/BD4.png" align="center"/>
 <p>
 El modelo relacional, está basado en las relaciones lógicas entre los datos, este modelo organiza y representa a los datos en forma de tablas de dos dimensiones, consistente en filas y columnas de datos.
 
