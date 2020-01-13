@@ -95,7 +95,7 @@ CREATE OR REPLACE FUNCTION actualizar_cantidad() RETURNS TRIGGER AS $actualizar_
   END;
 $actualizar_cantidad$ LANGUAGE plpgsql;
 ```
-Ahora para el registro de datos de despachos, el mismo se realizara mediante la llamada a la función **fnc_registra_despacho**:
+Ahora para el registro de datos de despachos, el mismo se realizara mediante la llamada a la función **fnc_registra_despacho** que de acuerdo a los parametros que son pasados, realiza el registro en las tablas **home_transaction **y **home_transaction_line_detail**:
 ```sql
 CREATE OR REPLACE FUNCTION "fnc_registra_despacho" (integer, character varying, integer,boolean,integer,integer,integer,integer,integer) RETURNS boolean AS
 $body$
