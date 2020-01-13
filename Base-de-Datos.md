@@ -1,5 +1,5 @@
 # Base de Datos
-<img src="https://github.com/E-Rosendo/mvc-manual-dcyt/blob/master/Resources/BD1.jpg"  width="300" height="252" align="right" />
+<img src="https://github.com/E-Rosendo/mvc-manual-dcyt/blob/master/Resources/BD1.png"  width="300" height="252" align="right" />
 Es un almacenamiento de datos formalmente definido, controlado centralmente para intentar servir a múltiples y diferentes aplicaciones. La base de datos es una fuente de datos que son compartidos por numerosos usuarios para diversas aplicaciones.
 
 Una base de datos constituye la representación abstracta de un problema del mundo real, así como los datos de información acerca del problema en cuestión. Se conocen también como banco de datos. La abreviatura de base de datos es DB que proviene de las palabras en inglés database
