@@ -3,13 +3,13 @@ Los lenguajes considerados para la comparación se listan a continuación:
 <table align="left">
   <tr>
     <th><a href="https://www.python.org">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Python-logo-notext.svg"/>
+      <img src="https://github.com/E-Rosendo/mvc-manual-dcyt/blob/master/Resources/postgresql-logo.png"  width="250" height="200" align="center" />
     </a></th>
     <th><a href="https://docs.microsoft.com/en-us/dotnet/">
-      <img src="https://logos-download.com/wp-content/uploads/2017/07/Microsoft_.NET_logo.png" width="104" height="100" />
+      <img src="https://github.com/E-Rosendo/mvc-manual-dcyt/blob/master/Resources/oracle.png"  width="250" height="200" align="center" />
     </a></th>
     <th><a href="https://golang.org">
-      <img src="https://logodix.com/logo/2142689.png" width="150" height="100" />
+      <img src="https://github.com/E-Rosendo/mvc-manual-dcyt/blob/master/Resources/Firebird_logo.svg.png"  width="250" height="200" align="center" />
     </a></th>
   </tr>
   <tr>
