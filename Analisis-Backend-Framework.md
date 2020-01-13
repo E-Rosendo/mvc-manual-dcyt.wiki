@@ -18,9 +18,9 @@ Analisis Externo | <ul><li>Hay un enorme mercado para las aplicaciones en línea
 
 ## GO **(Lang)**
 
-| | Fortalezas | Debilidades |
+| | **Fortalezas** | **Debilidades** |
 |--|--|--|
 Analisis Interno | <ul><li>Go es un lenguaje multiplataforma que le permite utilizar el sistema operativo que elija al compilar el código.</li><li>Golang es bastante fácil de instalar y tiene una calidad de depuración superior que lo ayuda a ganar popularidad sobre otros lenguajes.</li><li>Puede crear fácilmente el software de nivel de producción que elija, que incluye una variedad de casos de uso, desde las populares API web hasta el software de cifrado.</li><li>Es un lenguaje nativo de la nube que se aplica a los principales proyectos de desarrollo basados en Ethereum y Docker.</li><li>Es un lenguaje de código abierto que se adapta mejor a las arquitecturas de software de microservicio actuales y es de liviana estructura.</li><li>Soporte multiplataforma y concurrencia integrada, que le permite llevar a cabo múltiples procesos al mismo tiempo.</li></ul> | <ul><li>Al ser un lenguaje relativamente nuevo tiene una cantidad de paquetes y librerias importables significativamente menor a los competidores.</li></ul>
-| | Oportunidades | Amenazas |
+| | **Oportunidades** | **Amenazas** |
 Analisis Externo | <ul><li>Go es el lenguaje de tecnologías futuras como la inteligencia artificial y la computación en la nube. Está ganando popularidad entre las empresas y programadores que desean desarrollar sus aplicaciones web y sitios web comerciales en menos tiempo y con gastos mínimos; debido a su simplicidad, capacidades avanzadas de compilación, concurrencia moderna, canales y un ecosistema sólido.</li></ul> | <ul><li>Comunidad aún en crecimiento, por su poco tiempo de vida.</li><li>Le faltan muchas mejoras, lo que le hace menos robusto ante otros lenguajes bien definidos y con gran popularidad.</li><li>Carencia de expertos.</li>
 </ul>
