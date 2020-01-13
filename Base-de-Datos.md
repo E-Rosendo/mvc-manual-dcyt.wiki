@@ -8,6 +8,7 @@ Las bases de datos electrónicas contienen información relacionada que se encue
 ## Bases de Datos Relacionales
 <img src="https://github.com/E-Rosendo/mvc-manual-dcyt/blob/master/Resources/BD4.png" align="center"/>
 <p>
+
 El modelo relacional, está basado en las relaciones lógicas entre los datos, este modelo organiza y representa a los datos en forma de tablas de dos dimensiones, consistente en filas y columnas de datos.
 
 Este modelo surge como un intento de simplificar la estructura de las bases de datos, eliminando estructura padre/hijo del modelo jerárquico de la base de datos y en su lugar representar todos los datos en la base de datos como tablas conformada a su vez por renglones y columnas con valores de datos.
@@ -16,3 +17,6 @@ El objetivo del diseño de las bases de datos relacionales es la generación de 
 ## Sistemas de gestión de bases de datos (SGBD)
 
 Un sistema de gestión de bases de datos `(SGBD)` o DataBase Management System `(DBMS)` es una capa de software necesaria para crear, manipular y recuperar datos desde una base de datos. De acuerdo con McLeod y Miles, un SGBD es una herramienta de propósito general útil para estructurar, almacenar y controlar los datos ofreciendo interfaces de acceso a la base de datos. Tareas fundamentales que desempeñan estos sistemas hacen referencia a la seguridad de acceso a los datos, al mantenimiento de la integridad de los datos, a mecanismos de recuperación debidos a fallos físicos y lógicos, al control de concurrencia en el momento de acceder a los datos y a la eficiencia del sistema evaluada, generalmente, en términos del tiempo de respuesta a las consultas de los usuarios. Entre las funciones que ofrece al usuario un `SGBD` están la actualización, recuperación y almacenamiento de datos, el acceso al catálogo en el que se describen los datos almacenados, el soporte a transacciones, los servicios de control de concurrencia, recuperación y autorización, el soporte para comunicación de datos y servicios de integración y el soporte a la independencia de datos.
+<p>
+<img src="https://github.com/E-Rosendo/mvc-manual-dcyt/blob/master/Resources/BD2.png" align="center"/>
+<p>
