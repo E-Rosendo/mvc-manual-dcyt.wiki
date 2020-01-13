@@ -10,7 +10,7 @@ Analisis Externo | <ul><li> Python es pionero es en el uso de técnicas de scrap
 
 ## C# - **.NET Framework**
 
-| | Fortalezas | Debilidades |
+| | **Fortalezas **| **Debilidades** |
 |--|--|--|
 Analisis Interno | <ul> <li>Ofrece una manera rápida y económica, a la vez que segura y robusta, de desarrollar aplicaciones –o como la misma plataforma las denomina, soluciones– permitiendo una integración más rápida y ágil entre empresas y un acceso más simple y universal a todo tipo de información desde cualquier tipo de dispositivo.</li><li>Sencillez y compatibilidad con diferentes lenguajes de programación.</li><li>Los desarrolladores y los administradores de sistemas pueden configurar el nivel de seguridad, permitiendo a las organizaciones a liberar la necesidad de seguridad, ya que sólo se puede establecer directamente. Hay muchas opciones disponibles, como todo, desde HTTP, XML, TCP / IP y SOAP se puede utilizar para administrar el software en cuestión. -Amplia flexibilidad y escalabilidad.</li></ul> | <ul><li>El código manejado por la CLR suele ser más lento que el código Nativo.</li><li>La migración desde aplicaciones .NET puede ser difícil</li><li>No todas las versiones de .NET Framework son multiplataforma, y te fuerzan a utilizar windows como Sistema operativo principal.</li></ul>
 | | Oportunidades | Amenazas |
