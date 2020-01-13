@@ -2,8 +2,8 @@
  
 En esta sección igualmente usaremos [PgAdmin 4, Version 4.15](https://www.pgadmin.org/docs/pgadmin4/4.15/index.html), como herramienta para el trabajo con el DBMS PostgreSQL Versión 12.
 
-Especificamente, para nuestro caso de estudio con la aplicación [SIMS](https://sales-inventory-management.herokuapp.com/users/login/?next=/), haremos uso de las siguientes tablas:
-* **home_inventory:** Es la tabla que almacena los datos de articulos que poseen existencia.
+Específicamente, para nuestro caso de estudio con la aplicación [SIMS](https://sales-inventory-management.herokuapp.com/users/login/?next=/), haremos uso de las siguientes tablas:
+* **home_inventory:** Es la tabla que almacena los datos de artículos que poseen existencia.
 ```sql
 CREATE TABLE public.home_inventory
 (
@@ -27,6 +27,30 @@ CREATE TABLE public.home_inventory
     CONSTRAINT home_inventory_selling_price_check CHECK (selling_price >= 0)
 )
 TABLESPACE pg_default;
+```
+* **home_transaction:** Almacena los datos de los despachos que se registran. 
+```sql
+CREATE TABLE public.home_transaction
+(
+    id integer NOT NULL DEFAULT nextval('home_transaction_id_seq'::regclass),
+    cust_name character varying(255) COLLATE pg_catalog."default" NOT NULL,
+    quantity_r integer NOT NULL,
+    success boolean NOT NULL,
+    pid_id integer NOT NULL,
+    uid_id integer NOT NULL,
+    CONSTRAINT home_transaction_pkey PRIMARY KEY (id),
+    CONSTRAINT home_transaction_pid_id_b0426fed_fk_home_inventory_id FOREIGN KEY (pid_id)
+        REFERENCES public.home_inventory (id) MATCH SIMPLE
+        ON UPDATE NO ACTION
+        ON DELETE NO ACTION
+        DEFERRABLE INITIALLY DEFERRED,
+    CONSTRAINT home_transaction_uid_id_d9017f85_fk_auth_user_id FOREIGN KEY (uid_id)
+        REFERENCES public.auth_user (id) MATCH SIMPLE
+        ON UPDATE NO ACTION
+        ON DELETE NO ACTION
+        DEFERRABLE INITIALLY DEFERRED,
+    CONSTRAINT home_transaction_quantity_r_check CHECK (quantity_r >= 0)
+) TABLESPACE pg_default;
 ```
 
 mostraremos como actualizar el campo **quantity** de la tabla **home_inventory** a traves del uso de [Triggers](https://www.postgresql.org/docs/12/sql-createtrigger.html), en sintesis,  nuestro disparador, se encargará de actualizar el campo quantity, esto depende de la acción que se ejecute sobre la tabla **home_transaction_line_detail** ,en sintesis, se evaluará:
