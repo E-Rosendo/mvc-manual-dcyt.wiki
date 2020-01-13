@@ -1,4 +1,4 @@
-## Propuesta de Metodologia para el desarrollo de Aplicaciones Web basadas en el patron MVC
+## Propuesta de Metodologia para el Desarrollo de Aplicaciones Web basadas en el patrón MVC
 <p align="center">
   <img src="https://github.com/E-Rosendo/mvc-manual-dcyt/blob/master/Resources/LOGOUCLA3.jpg" height="212" width="200"/>
 </p>
