@@ -127,9 +127,6 @@ Para el registro de un despacho, la aplicación hará la invocación de la funci
 ```sql
 SELECT fnc_registra_despacho (3,'ABASTO IMPERIAL',17,TRUE,1,1,1,91000,1);
 ```
+Antes de la ejecución de la función **fnc_registra_despacho**, se muestra el contenido de las tablas home_inventory, home_transaction y home_transaction_line_detail:
 
-Arrojando como resultado:
-```sql
-Successfully run. Total query runtime: 84 msec.
-1 rows affected.
-```
+<img src="https://github.com/E-Rosendo/mvc-manual-dcyt/blob/master/Resources/inventory1.JPG"  width="300" height="252" align="left" />
