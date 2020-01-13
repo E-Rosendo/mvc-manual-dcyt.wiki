@@ -136,7 +136,7 @@ Antes de la ejecución de la función **fnc_registra_despacho**, se muestra el c
 Una vez que es ejecutada el llamado de **fnc_registra_despacho ** como se indicó anteriormente, podemos observar los cambios generados:
 
 <img src="https://github.com/E-Rosendo/mvc-manual-dcyt/blob/master/Resources/ejecucion_fnc1.JPG" align="left" />
-La función retorna el valor **TRUE**, despues de ejecutarse exitosamente.
+La función retorna el valor **TRUE** , después de ejecutarse exitosamente.
 
 El campo **quantity** de la tabla **home_inventory** es actualizado, ya que su valor anteriormente era de 150 unidades y como se registró un despacho de 17 unidades, actualiza su valor a 133:
 
