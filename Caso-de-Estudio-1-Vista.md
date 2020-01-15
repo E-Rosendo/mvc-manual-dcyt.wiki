@@ -1,6 +1,6 @@
 # Vista
 
-Con la finalidad de mantener coherencia con las ideas expuestas esn la descripción del modelo para este caso de estudiom, se decidió considerar el formulario de registro, ya que este afecta  a la tabla empresa.
+Con la finalidad de mantener coherencia con las ideas expuestas es la descripción del modelo para este caso de estudio, se decidió considerar el formulario de registro ya que la información solicitada en esta forma es registrada en la tabla *empresa* de la base de datos.
 
 
 ## Pantalla de Inicio
