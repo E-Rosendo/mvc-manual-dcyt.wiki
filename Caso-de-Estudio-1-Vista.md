@@ -1,7 +1,14 @@
 # Vista
 
-Con la finalidad de mantener coherencia con las ideas expuestas es la descripción del modelo para este caso de estudio, se decidió considerar el formulario de registro ya que la información solicitada en esta forma es registrada en la tabla *empresa* de la base de datos.
+Con la finalidad de mantener coherencia con las ideas expuestas es la descripción del [modelo](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Caso-de-Estudio-1-Modelo) para este caso de estudio, se decidió considerar el formulario de registro ya que la información solicitada en esta forma es registrada en la tabla *tbempresa* de la base de datos.
 
+Para el diseño de la vista, usaremos el editor de código [Visual Studio Code](https://code.visualstudio.com), el cual no es limitativo, ya que para este trabajo se puede utilizar cualquier editor de código([Sublime Text](https://www.sublimetext.com), [Atom](https://atom.io), [Notepad++](https://notepad-plus-plus.org)), Entorno de desarrollo integrado(PHPStorm, WebStorm) o Website Builder(Pinegrow, CoffeeCup Free HTML Editor, Joomla) .
+
+## Formularios HTML
+
+Los formularios HTML son uno de los puntos principales de interacción entre un usuario y un sitio web o aplicación. Ellos permiten a los usuarios enviar información a un sitio web. La mayor parte de las veces se envía información a un servidor web, pero la página web también puede interceptarla para usarla por su lado.
+
+Un formulario HTML está hecho de uno o más widgets. Estos widgets pueden ser campos de texto (de una linea o multilínea), cajas de selección, botones, checkboxes, o botones de radio. La mayoría del tiempo, estos widgets están junto a un label que describe su propósito.
 
 ## Pantalla de Inicio
 
