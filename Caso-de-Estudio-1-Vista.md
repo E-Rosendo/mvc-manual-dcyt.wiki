@@ -1,6 +1,7 @@
 # Vista
 
-En la siguiente pantalla se pueden observar la vistas correspondientes a las diversas pantallas desplegadas dentro de el site **CobraFacilYa**.
+Con la finalidad de mantener coherencia con las ideas expuestas esn la descripción del modelo para este caso de estudiom, se decidió considerar el formulario de registro, ya que este afecta  a la tabla empresa.
+
 
 ## Pantalla de Inicio
 
