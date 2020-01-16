@@ -73,7 +73,18 @@ Un formulario HTML está hecho de uno o más widgets. Estos widgets pueden ser c
 
 ### El elemento `<form>`
 
+Todos los formularios HTML comienzan con el elemento `<form>` de la siguiente forma:
 
+```HTML
+<form action="/my-handling-form-page" method="post">
+
+</form>
+```
+
+Este elemento define formalmente un formulario. Es un contenedor como lo son `<div>` o `<p>`, pero también soporta algunos atributos específicos para configurar la forma en que el formulario se comporta. Todos sus atributos son opcionales pero se considera una buena práctica que siempre al menos el los atributos action y method se encuentren presentes.
+
+* El atributo action define la locación (una URL) desde donde la información recolectada por el formulario debería enviarse.
+* El atributo method define con que método HTTP se enviará la información (puede ser "get" o "post"). 
 
 ### Formulario Lleno
 <p align="center">
