@@ -7,10 +7,10 @@ Para el análisis de la vista usaremos las herramientas de desarrollo de Google 
 
 A continuación, se muestra los elementos presentes en esta vista del caso de estudio:
 
-
-<img src="https://github.com/E-Rosendo/mvc-manual-dcyt/blob/master/Resources/code-fragments/Img-1.png">
-<img src="https://github.com/E-Rosendo/mvc-manual-dcyt/blob/master/Resources/code-fragments/img-2.PNG">
-
+<p align="center">
+  <img src="https://github.com/E-Rosendo/mvc-manual-dcyt/blob/master/Resources/code-fragments/Img-1.png">
+  <img src="https://github.com/E-Rosendo/mvc-manual-dcyt/blob/master/Resources/code-fragments/img-2.PNG">
+</p>
 
 El código `HTML` correspondiente a la vista de registro es el siguiente:
 
@@ -71,7 +71,11 @@ Los formularios HTML son uno de los puntos principales de interacción entre un 
 
 Un formulario HTML está hecho de uno o más widgets. Estos widgets pueden ser campos de texto (de una linea o multilínea), cajas de selección, botones, checkboxes, o botones de radio. La mayoría del tiempo, estos widgets están junto a un label que describe su propósito.
 
+### El elemento `<form>`
+
+
 
 ### Formulario Lleno
-
-<img src="https://github.com/E-Rosendo/mvc-manual-dcyt/blob/master/Resources/code-fragments/Img-3.png">
+<p align="center">
+   <img src="https://github.com/E-Rosendo/mvc-manual-dcyt/blob/master/Resources/code-fragments/Img-3.png">
+</p>
