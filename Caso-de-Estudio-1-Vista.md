@@ -12,14 +12,51 @@ A continuacion, se muestra los elementos presentes en esta vista del caso de est
 <img src="https://github.com/E-Rosendo/mvc-manual-dcyt/blob/master/Resources/code-fragments/img-2.PNG">
 
 
-El codigo HTML correspondiente a la vista de registro es el siguiente:
+El codigo `HTML` correspondiente a la vista de registro es el siguiente:
 
 
 ```html
 
 <form action="php/Cntrlr.php" class="was-validated text-body justify-content-center d-flex" data-pg-name="frmEMP_Edit" enctype="multipart/form-data" id="frmEMP_Edit" method="post" name="frmEMP_Edit" role="form" data-toggle="modal">
   <fieldset id="frmEMP_Edit_fieldset">
+    <div class="container row justify-content-center p-3 ">
+      
+      <div class="col-12 col-md-8 d-flex justify-content-between">
+        <h4 class="text-light bg-primary w-100">Registro de cuenta CobraFacilYA</h4>
+        <button class="btn mr-2 ml-2 btn-sm p-1 btn-primary" data-pg-name="btAyuda" data-target="#CFY-A01-Registro" 
+           data-toggle="modal" id="btAyuda">?
+        </button>
+      </div>
 
+     <div class="row justify-content-center col-12 border mb-2 pb-1">
+       <div class="alert alert-primary col-8 mb-0 mt-2" role="alert">Información del propietario de la cuenta 
+          CobraFacilYA
+       </div>
+       
+       <div class="col-12 col-md-8">
+         <label for="Nombre">Nombre</label>
+         <input class="form-control" data-pg-name="Nombre" id="Nombre" name="Nombre" placeholder="Su nombre o el de su 
+           comercio/empresa" onchange="NombreChange()" required="" type="text">
+         <div class="invalid-feedback ">Introduzca su nombre o el de la empresa</div>
+       </div>
+       
+       <div class="col-12 col-md-8">
+         <label for="Direccion">Direccion</label>
+         <textarea class="form-control" data-pg-name="Direccion" id="Direccion" name="Direccion" placeholder="Indique 
+           la ubicación"></textarea>
+         <div class="invalid-feedback ">Introduzca su dirección</div>
+       </div>
+       
+       <div class="col-12 col-md-8">
+         <label for="Observaciones">Expectativas con CobraFacilYA -
+           <i>Opcional</i>
+         </label>
+         <textarea class="form-control" data-pg-name="Observaciones" id="Observaciones" name="Observaciones" 
+           placeholder="Háblenos de sus necesidades y expectativas con CobraFacilYA" rows="3"></textarea>
+         <div class="invalid-feedback ">Ofrézcanos información relevante para el servicio a obtener</div>
+        </div>
+      </div>
+    </div>
   </fieldset>
 </form>
 
@@ -34,5 +71,3 @@ Un formulario HTML está hecho de uno o más widgets. Estos widgets pueden ser c
 ### Formulario Lleno
 
 <img src="https://github.com/E-Rosendo/mvc-manual-dcyt/blob/master/Resources/code-fragments/Img-3.png">
-
-El codigo `HTML` asociado a dicha vista se puede observar a continuación:
