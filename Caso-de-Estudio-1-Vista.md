@@ -100,7 +100,7 @@ En el elemento `<input>`, el atributo mas importante es *type*. Este atributo es
 
 Por último pero no menos importante, veamos la sintaxis del `<input />` vs. `<textarea></textarea>`. Esta es una de las extrañezas del HTML. La etiqueta `<input>` se cierra a si misma, lo que significa que si quieres cerrar formalmente el elemento, tienes que agregar un " / " al final del mismo y no una etiqueta de cierre. Por el contrario, `<textarea>` no es un elemento que se cierre a si mismo, por lo que tienes que cerrarlo con su etiqueta correspondiente. Esto tiene impacto sobre una característica específica de los formularios HTML: la forma en que defines el valor por defecto.
 
-ejemplo de etiqueta input:
+Ejemplo de etiqueta input:
 
 ```html
 <input class="form-control" data-pg-name="Email" id="Email" name="Email" placeholder="Correo electrónico" type="email" required="">
