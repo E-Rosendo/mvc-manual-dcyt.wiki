@@ -86,6 +86,69 @@ Este elemento define formalmente un formulario. Es un contenedor como lo son `<d
 * El atributo action define la locación (una URL) desde donde la información recolectada por el formulario debería enviarse.
 * El atributo method define con que método HTTP se enviará la información (puede ser "get" o "post"). 
 
+### Elementos `<label>`, `<input>`, y `<textarea>`
+
+Los elementos `<div>` están allí para estructurar nuestro código de forma conveniente y poder darles estilos de una forma más sencilla. Puedes notar el uso de atributo *for* en todos los elementos `<label>`; es la forma correcta de unir un label a un widget en un formulario. Este atributo referencia el id del widget correspondiente. Hay algunos beneficios de hacer esto. El más obvio es permitir al usuario hacer click en el label para activar el widget correspondiente.
+
+```
+<label for="Nombre">Nombre</label>
+         <input class="form-control" data-pg-name="Nombre" id="Nombre" name="Nombre" placeholder="Su nombre o el de su 
+           comercio/empresa" onchange="NombreChange()" required="" type="text">
+```
+
+En el elemento `<input>`, el atributo mas importante es *type*. Este atributo es sumamente importante porque define la forma en que el elemento `<input>` se comporta. Puede cambiar radicalmente el elemento. En nuestro ejemplo usamos únicamente el valor text - el valor por defecto de este atributo. Representa un campo de texto básico de una linea que acepta cualquier tipo de texto sin ningún control o validación. 
+
+Por último pero no menos importante, veamos la sintaxis del `<input />` vs. `<textarea></textarea>`. Esta es una de las extrañezas del HTML. La etiqueta `<input>` se cierra a si misma, lo que significa que si quieres cerrar formalmente el elemento, tienes que agregar un " / " al final del mismo y no una etiqueta de cierre. Por el contrario, `<textarea>` no es un elemento que se cierre a si mismo, por lo que tienes que cerrarlo con su etiqueta correspondiente. Esto tiene impacto sobre una característica específica de los formularios HTML: la forma en que defines el valor por defecto.
+
+ejemplo de etiqueta input:
+
+```html
+<input class="form-control" data-pg-name="Email" id="Email" name="Email" placeholder="Correo electrónico" type="email" required="">
+```
+
+Ejemplo de etiqueta textarea:
+
+```html
+<textarea class="form-control" data-pg-name="Observaciones" id="Observaciones" name="Observaciones" placeholder="Háblenos de sus necesidades y expectativas con CobraFacilYA" rows="3"></textarea>
+```
+
+Para definir el valor por defecto de un elemento `<input>` debes usar el atributo *value* de la siguiente forma:
+
+```html
+<input type="text" value="by default this element is filled with this text" />
+```
+
+Por el contrario, si quieres definir el valor por defecto de un `<textarea>`, solamente tienes que poner el valor por defecto entre el comienzo y el final de las etiquetas del elemento `<textarea>`, así:
+
+```html
+<textarea>by default this element is filled with this text</textarea>
+```
+
+### El elemento `<button>`
+```html
+<div class="button">
+  <button type="submit">Send your message</button>
+</div>
+```
+Un botón puede ser de tres tipos: `submit`, `reset`, o `button`.
+
+* Un click en un botón *submit* envía la información del formulario a una pagina web definida por defecto en el atributo action del elemento `<form>`.
+* Un click en un botón *reset* reinicia inmediatamente todos los widgets del formulario a sus valores por defecto. Desde un punto de viste de UX, esto se considera una mala práctica.
+* Un click en un botón *button* no genera acción, pero es muy útil para construir botones customizados con JavaScript.
+
+En el caso de estudio podemos observar la presencia de dos botones en el formulario, al analizar su código html notamos que uno es de tipo *submit* y otro del tipo *button*. A continuación, mostramos su código:
+
+```html
+<button class="btn btn-primary ml-3" type="submit">Guardar</button>
+```
+```html
+<button class="btn btn-primary ml-3" data-pg-name="btDiscard" id="btDiscard" type="button">Descartar
+</button>
+```
+
+Puedes también usar el elemento `<input>` con el *type* correspondiente para producir un botón. La diferencia principal con el elemento `<button>` es que el elemento `<input>` únicamente permite texto plano como su label mientras que el elemento `<button>` permite contenido HTML en su label.
+
+
 ### Formulario Lleno
 <p align="center">
    <img src="https://github.com/E-Rosendo/mvc-manual-dcyt/blob/master/Resources/code-fragments/Img-3.png">
