@@ -20,7 +20,7 @@ Los lenguajes considerados para la comparación se listan a continuación:
     </td>
     <td align=center>
     <a href="https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Analisis-Gestores-Db">
-    Oracle
+    MySQL
     </a>
     </td>
     <td align=center>
