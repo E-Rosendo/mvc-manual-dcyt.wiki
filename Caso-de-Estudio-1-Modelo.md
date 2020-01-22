@@ -230,3 +230,22 @@ $body$
 LANGUAGE 'plpgsql' VOLATILE CALLED ON NULL INPUT SECURITY INVOKER;
 
 ```
+**Emininación de registros de la table tbempresa**
+```sql
+
+CREATE OR REPLACE FUNCTION "fnc_elimina_empresa" (d_identificador) 
+RETURNS integer AS
+$body$
+DECLARE
+v_idemp alias for $1;
+v_resultado integer;
+BEGIN
+v_resultado:=0;
+ DELETE FROM tbempresa WHERE idemp=v_idemp;
+	GET DIAGNOSTICS v_resultado = ROW_COUNT;
+RETURN v_resultado;
+END;
+$body$
+LANGUAGE 'plpgsql' VOLATILE CALLED ON NULL INPUT SECURITY INVOKER;
+
+```
