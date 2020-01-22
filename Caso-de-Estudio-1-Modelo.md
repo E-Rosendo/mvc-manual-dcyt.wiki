@@ -162,35 +162,8 @@ Para esto mostraremos las funciones creadas para la Inserción, Actualización y
 **Inserción de registros de la tabla tbempresa**
 ```sql
 
-CREATE OR REPLACE FUNCTION "fnc_registra_empresa" (d_identificador,d_text80 ,d_text12,d_text300, d_nro_tlf,d_nro_tlf,d_email,d_text80,d_text300,d_text12,d_emp_tipocuenta,d_emp_tipodescarga,d_ci_rif,d_text20,d_text20) 
-RETURNS boolean AS
-$body$
-DECLARE
-v_idemp alias for $1;
-v_nombre alias for $2;
-v_alias alias for $3;
-v_direccion alias for $4;
-v_telefono1 alias for $5;
-v_telefono2 alias for $6;
-v_email alias for $7;
-v_contacto alias for $8;
-v_observaciones alias for $9;
-v_nrocuenta alias for $10;
-v_tipocuenta alias for $11;
-v_tipodescarga alias for $12;
-v_ci_rif alias for $13;
-v_password alias for $14;
-v_passwordconfirm alias for $15;
-v_resultado boolean;
-BEGIN
-v_resultado:=FALSE;
- INSERT INTO public.tbempresa (idemp,nombre,"alias",direccion,telefono1,telefono2,email,contacto,observaciones,nrocuenta,tipocuenta ,tipodescarga,ci_rif,"password",passwordconfirm)
- VALUES (v_idemp,v_nombre,v_alias,v_direccion,v_telefono1,v_telefono2,v_email,v_contacto,v_observaciones,v_nrocuenta,v_tipocuenta,v_tipodescarga,v_ci_rif,v_password,v_passwordconfirm);
-	v_resultado:=TRUE;
-RETURN v_resultado;
-END;
-$body$
-LANGUAGE 'plpgsql' VOLATILE CALLED ON NULL INPUT SECURITY INVOKER;
+FUNCTION "fnc_registra_empresa"
+
 ```
 **Actualización de registros de la tabla tbempresa**
 
