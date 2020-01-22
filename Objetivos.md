@@ -1,4 +1,4 @@
-[Home](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki)»[Objetivo](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Objetivos)
+[Home](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki)»[Objetivos](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Objetivos)
 ### Objetivo General
 Proveer al DCyT, una propuesta de metodología para el desarrollo de aplicaciones web, basada en la arquitectura **Modelo-Vista-Cotrolador** ó **MVC**.
 
