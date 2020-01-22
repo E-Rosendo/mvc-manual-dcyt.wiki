@@ -15,7 +15,7 @@
   * [Gestores BD](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Comparación-de-Gestores-para-utilizar-con-la-Base-de-datos)
     * [Análisis FODA](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Analisis-Gestores-Db)
   * [Casos de Estudio](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Casos-de-Estudio)
-    * [Caso 1. CobraFacilYa](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Caso-de-Estudio-1)
+    * [Caso 1. CobraFacilYa](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Caso-de-Estudio-1-CobraFacilYa)
       * [Modelo](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Caso-de-Estudio-1-Modelo)
       * [Vista](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Caso-de-Estudio-1-Vista)
       * [Controlador](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Caso-de-Estudio-1-Controlador)
