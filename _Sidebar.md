@@ -1,7 +1,7 @@
 * [Home](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki)
   * [Prefacio](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Prefacio)
   * [Introducción](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Introduccion)
-  * [Objetivos](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Objetivos)
+  * [Objetivos](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Objetivos-de-la-Propuesta)
   * [Perfil de los Autores](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Perfil-Profesional-de-los-Autores)
   * [Mapa del Sitio](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Mapa-del-Sitio)
   * [Modelo Vista Controlador](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Modelo-Vista-Controlador-(MVC))
