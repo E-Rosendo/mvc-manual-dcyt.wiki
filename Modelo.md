@@ -1,4 +1,4 @@
-[Home](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki)»[Modelo Vista Controlador](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Modelo)»[Modelo](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Modelo)
+[Home](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki)»[Modelo Vista Controlador(MVC)](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Modelo-Vista-Controlador-%28MVC%29)»[Modelo](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Modelo)
 
 
 Este componente se encarga de manipular, gestionar y actualizar los datos. Si se utiliza una base de datos aquí es donde se realizan las consultas, búsquedas, filtros y actualizaciones.
