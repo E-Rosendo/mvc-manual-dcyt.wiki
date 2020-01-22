@@ -152,3 +152,42 @@ UPDATE 0
 Query returned successfully in 72 msec.
 ```
 A pesar que en este caso, se intenta cambiar solo el valor del campo _password_, al invocarse el llamado a la función _comparar_passwords _a través del trigger, no se interrumpe la ejecución del comando UPDATE, sino que lo ejecuta pero no permite la actualizacion de los campos, es por esto que en el resultado indica **_UPDATE 0_**.
+
+Protección de Datos
+
+Una de las bondades del esquema MVC, es que al nivel del Modelo, podemos protejer toda la data que vamos a almacenar en la BD de cualquier aplicación, para este primer caso de estudio mostraremos como a traves de funciones en PostgreSQL, podremos  blindar nuestros datos.
+
+```sql
+
+CREATE OR REPLACE FUNCTION "fnc_registra_empresa" (d_identificador,d_text80 ,d_text12,d_text300, d_nro_tlf,d_nro_tlf,d_email,d_text80,d_text300,d_text12,d_emp_tipocuenta,d_emp_tipodescarga,d_ci_rif,d_text20,d_text20) 
+RETURNS boolean AS
+$body$
+DECLARE
+v_idemp alias for $1;
+v_nombre alias for $2;
+v_alias alias for $3;
+v_direccion alias for $4;
+v_telefono1 alias for $5;
+v_telefono2 alias for $6;
+v_email alias for $7;
+v_contacto alias for $8;
+v_observaciones alias for $9;
+v_nrocuenta alias for $10;
+v_tipocuenta alias for $11;
+v_tipodescarga alias for $12;
+v_ci_rif alias for $13;
+v_password alias for $14;
+v_passwordconfirm alias for $15;
+v_resultado boolean;
+BEGIN
+v_resultado:=FALSE;
+ INSERT INTO public.tbempresa (idemp,nombre,"alias",direccion,telefono1,telefono2,email,contacto,observaciones,nrocuenta,tipocuenta ,tipodescarga,ci_rif,"password",passwordconfirm)
+ VALUES (v_idemp,v_nombre,v_alias,v_direccion,v_telefono1,v_telefono2,v_email,v_contacto,v_observaciones,v_nrocuenta,v_tipocuenta,v_tipodescarga,v_ci_rif,v_password,v_passwordconfirm);
+	v_resultado:=TRUE;
+RETURN v_resultado;
+END;
+$body$
+LANGUAGE 'plpgsql' VOLATILE CALLED ON NULL INPUT SECURITY INVOKER;
+
+```
+
