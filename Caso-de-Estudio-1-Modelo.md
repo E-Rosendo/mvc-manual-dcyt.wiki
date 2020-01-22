@@ -162,7 +162,7 @@ Para esto mostraremos las funciones creadas para la Inserción, Actualización y
 **Inserción de registros de la tabla tbempresa**
 ```sql
 
-CREATE OR REPLACE FUNCTION "fnc_actualiza_empresa" (d_identificador,d_text80 ,d_text12,d_text300, d_nro_tlf,d_nro_tlf,d_email,d_text80,d_text300,d_text12,d_emp_tipocuenta,d_emp_tipodescarga,d_ci_rif,d_text20,d_text20) 
+CREATE OR REPLACE FUNCTION "fnc_registra_empresa" (d_identificador,d_text80 ,d_text12,d_text300, d_nro_tlf,d_nro_tlf,d_email,d_text80,d_text300,d_text12,d_emp_tipocuenta,d_emp_tipodescarga,d_ci_rif,d_text20,d_text20) 
 RETURNS integer AS
 $body$
 DECLARE
@@ -184,11 +184,8 @@ v_passwordconfirm alias for $15;
 v_resultado integer;
 BEGIN
 v_resultado:=0;
- UPDATE tbempresa SET nombre=v_nombre,"alias"=v_alias,direccion=v_direccion,telefono1=V_telefono1,telefono2=v_telefono2,
- 					email=v_email,contacto=v_contacto,observaciones=v_observaciones,nrocuenta=v_nrocuenta,
-					tipocuenta=v_tipocuenta,tipodescarga=v_tipodescarga,ci_rif=v_ci_rif,"password"=v_password,
-					passwordconfirm=v_passwordconfirm
-		WHERE	 idemp=v_idemp;
+ INSERT INTO public.tbempresa (idemp,nombre,"alias",direccion,telefono1,telefono2,email,contacto,observaciones,nrocuenta,tipocuenta ,tipodescarga,ci_rif,"password",passwordconfirm)
+ VALUES (v_idemp,v_nombre,v_alias,v_direccion,v_telefono1,v_telefono2,v_email,v_contacto,v_observaciones,v_nrocuenta,v_tipocuenta,v_tipodescarga,v_ci_rif,v_password,v_passwordconfirm);
 	GET DIAGNOSTICS v_resultado = ROW_COUNT;
 RETURN v_resultado;
 END;
