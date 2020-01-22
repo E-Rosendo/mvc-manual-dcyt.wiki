@@ -230,7 +230,7 @@ $body$
 LANGUAGE 'plpgsql' VOLATILE CALLED ON NULL INPUT SECURITY INVOKER;
 
 ```
-**Emininación de registros de la table tbempresa**
+**Eliminación de registros de la tabla tbempresa**
 ```sql
 
 CREATE OR REPLACE FUNCTION "fnc_elimina_empresa" (d_identificador) 
