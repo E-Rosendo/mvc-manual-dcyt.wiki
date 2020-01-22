@@ -1,4 +1,4 @@
-
+[Home](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki) » [Modelo Vista Controlador(MVC)](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Modelo-Vista-Controlador-%28MVC%29) » [Controlador](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Controlador)
 
 Este se encarga de gestionar las instrucciones que se reciben, atenderlas y procesarlas. Por medio de él se comunican el modelo y la vista: solicitando los datos necesarios; manipulándolos para obtener los resultados; y entregándolos a la vista para que pueda mostrarlos.
 
