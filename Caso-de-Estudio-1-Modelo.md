@@ -155,7 +155,9 @@ A pesar que en este caso, se intenta cambiar solo el valor del campo _password_,
 
 **Protección de Datos**
 
-Una de las bondades del esquema MVC, es que al nivel del Modelo, podemos protejer toda la data que vamos a almacenar en la BD de cualquier aplicación, para este primer caso de estudio mostraremos como a traves de funciones en PostgreSQL, podremos  blindar nuestros datos.
+Una de las bondades del esquema MVC, es que al nivel del Modelo, podemos proteger toda la data que vamos a almacenar en la BD de cualquier aplicación, para este caso de estudio mostraremos como a través de funciones en PostgreSQL, podremos  blindar nuestros datos.
+
+Para esto mostraremos las funciones creadas para la Inserción, Actualización y Eliminación de registros de la tabla tbempresa.
 
 ```sql
 
@@ -190,4 +192,3 @@ $body$
 LANGUAGE 'plpgsql' VOLATILE CALLED ON NULL INPUT SECURITY INVOKER;
 
 ```
-
