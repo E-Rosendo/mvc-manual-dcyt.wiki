@@ -159,6 +159,7 @@ Una de las bondades del esquema MVC, es que al nivel del Modelo, podemos protege
 
 Para esto mostraremos las funciones creadas para la Inserción, Actualización y Eliminación de registros de la tabla tbempresa.
 
+**Inserción de registros de la tabla tbempresa**
 ```sql
 
 CREATE OR REPLACE FUNCTION "fnc_registra_empresa" (d_identificador,d_text80 ,d_text12,d_text300, d_nro_tlf,d_nro_tlf,d_email,d_text80,d_text300,d_text12,d_emp_tipocuenta,d_emp_tipodescarga,d_ci_rif,d_text20,d_text20) 
@@ -190,5 +191,39 @@ RETURN v_resultado;
 END;
 $body$
 LANGUAGE 'plpgsql' VOLATILE CALLED ON NULL INPUT SECURITY INVOKER;
-
+```
+**Actualización de registros de la tabla tbempresa**
+```sql
+CREATE OR REPLACE FUNCTION "fnc_actualiza_empresa" (d_identificador,d_text80 ,d_text12,d_text300, d_nro_tlf,d_nro_tlf,d_email,d_text80,d_text300,d_text12,d_emp_tipocuenta,d_emp_tipodescarga,d_ci_rif,d_text20,d_text20) 
+RETURNS integer AS
+$body$
+DECLARE
+v_idemp alias for $1;
+v_nombre alias for $2;
+v_alias alias for $3;
+v_direccion alias for $4;
+v_telefono1 alias for $5;
+v_telefono2 alias for $6;
+v_email alias for $7;
+v_contacto alias for $8;
+v_observaciones alias for $9;
+v_nrocuenta alias for $10;
+v_tipocuenta alias for $11;
+v_tipodescarga alias for $12;
+v_ci_rif alias for $13;
+v_password alias for $14;
+v_passwordconfirm alias for $15;
+v_resultado integer;
+BEGIN
+v_resultado:=0;
+ UPDATE tbempresa SET nombre=v_nombre,"alias"=v_alias,direccion=v_direccion,telefono1=V_telefono1,telefono2=v_telefono2,
+ 					email=v_email,contacto=v_contacto,observaciones=v_observaciones,nrocuenta=v_nrocuenta,
+					tipocuenta=v_tipocuenta,tipodescarga=v_tipodescarga,ci_rif=v_ci_rif,"password"=v_password,
+					passwordconfirm=v_passwordconfirm
+		WHERE	 idemp=v_idemp;
+	v_resultado:=ROW_COUNT;
+RETURN v_resultado;
+END;
+$body$
+LANGUAGE 'plpgsql' VOLATILE CALLED ON NULL INPUT SECURITY INVOKER;
 ```
