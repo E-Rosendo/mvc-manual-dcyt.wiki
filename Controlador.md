@@ -4,7 +4,7 @@ Este se encarga de gestionar las instrucciones que se reciben, atenderlas y proc
 
 Para tener una ejecución de los eventos correctamente, se creará el controlador y será el intermediario entre el [**modelo**](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Modelo) y la [**vista**](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Vista).
 
-```java
+```php
 public class InternController {
     private Intern model;
     private InternView view;
