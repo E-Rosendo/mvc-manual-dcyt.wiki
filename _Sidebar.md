@@ -7,7 +7,7 @@
   * [Modelo Vista Controlador](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Modelo-Vista-Controlador-(MVC))
   * [Base de Datos](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Base-de-Datos)
   * [Ciclo de Desarrollo de Software](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Ciclo-de-Desarrollo-de-Software)
-  * [Control de Versiones](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Control-de-Versiones)
+  * [Control de Versiones](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Sistema-de-Control-de-Versiones)
   * [Backend](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Comparación-de-lenguajes-para-utilizar-en-el-Backend)
     * [Análisis FODA](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Analisis-Backend-Framework)
   * [Frontend](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Comparación-de-Frameworks-para-utilizar-en-el-Frontend)
