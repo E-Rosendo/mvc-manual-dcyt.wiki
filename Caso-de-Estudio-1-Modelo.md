@@ -151,4 +151,4 @@ UPDATE 0
 
 Query returned successfully in 72 msec.
 ```
-A pesar que en este caso, se intenta cambiar solo el valor del campo _password_, al invocarse el llamado a la función _comparar_passwords _a través del trigger, no se interrumpe la ejecución del comando UPDATE, sino que lo ejecuta pero no permite la actualizacion de los campos, por eso en el resultado indica **_UPDATE 0_**.
+A pesar que en este caso, se intenta cambiar solo el valor del campo _password_, al invocarse el llamado a la función _comparar_passwords _a través del trigger, no se interrumpe la ejecución del comando UPDATE, sino que lo ejecuta pero no permite la actualizacion de los campos, es por esto que en el resultado indica **_UPDATE 0_**.
