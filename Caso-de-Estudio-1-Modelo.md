@@ -193,6 +193,7 @@ $body$
 LANGUAGE 'plpgsql' VOLATILE CALLED ON NULL INPUT SECURITY INVOKER;
 ```
 **Actualización de registros de la tabla tbempresa**
+
 ```sql
 CREATE OR REPLACE FUNCTION "fnc_actualiza_empresa" (d_identificador,d_text80 ,d_text12,d_text300, d_nro_tlf,d_nro_tlf,d_email,d_text80,d_text300,d_text12,d_emp_tipocuenta,d_emp_tipodescarga,d_ci_rif,d_text20,d_text20) 
 RETURNS integer AS
@@ -221,9 +222,10 @@ v_resultado:=0;
 					tipocuenta=v_tipocuenta,tipodescarga=v_tipodescarga,ci_rif=v_ci_rif,"password"=v_password,
 					passwordconfirm=v_passwordconfirm
 		WHERE	 idemp=v_idemp;
-	v_resultado:=ROW_COUNT;
+	GET DIAGNOSTICS v_resultado = ROW_COUNT;
 RETURN v_resultado;
 END;
 $body$
 LANGUAGE 'plpgsql' VOLATILE CALLED ON NULL INPUT SECURITY INVOKER;
+
 ```
