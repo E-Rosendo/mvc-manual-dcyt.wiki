@@ -1,3 +1,5 @@
+[Home](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki) » [Casos de Estudio](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Casos-de-Estudio) » [Caso 2. SIMS](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Caso-de-Estudio-2) » [Modelo](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Caso-de-Estudio-2-Modelo)
+
 # Modelo
  
 En esta sección igualmente usaremos [PgAdmin 4, Version 4.15](https://www.pgadmin.org/docs/pgadmin4/4.15/index.html), como herramienta para el trabajo con el DBMS PostgreSQL Versión 12.
