@@ -5,13 +5,13 @@ Los lenguajes considerados para la comparación se listan a continuación:
 <p align="center">
 <table align="left">
   <tr>
-    <th><a href="https://www.python.org">
+    <th><a href="https://www.postgresql.org/">
       <img src="https://github.com/E-Rosendo/mvc-manual-dcyt/blob/master/Resources/postgresql-logo.png"  width="250" height="200" align="center" />
     </a></th>
     <th><a href="https://www.mysql.com/">
       <img src="https://github.com/E-Rosendo/mvc-manual-dcyt/blob/master/Resources/MySQL logo.png"  width="250" height="200" align="center" />
     </a></th>
-    <th><a href="https://golang.org">
+    <th><a href="https://firebirdsql.org/">
       <img src="https://github.com/E-Rosendo/mvc-manual-dcyt/blob/master/Resources/Firebird_logo.svg.png"  width="250" height="200" align="center" />
     </a></th>
   </tr>
