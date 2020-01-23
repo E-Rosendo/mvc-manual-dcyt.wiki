@@ -1,3 +1,5 @@
+[Home](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki) » [Casos de Estudio](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Casos-de-Estudio) » [Caso 2. SIMS](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Caso-de-Estudio-2) » [Vista](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Caso-de-Estudio-2-Vista)
+
 # Vista
 
 En la siguiente pantalla se pueden observar la vistas correspondientes a las diversas pantallas desplegadas dentro de el site de demostración para este caso de estudio.
