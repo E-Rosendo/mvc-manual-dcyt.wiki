@@ -1,7 +1,6 @@
-# Análisis FODA para Framework a utilizar en Backend
-
 [Home](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki) » [Backend](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Comparación-de-lenguajes-para-utilizar-en-el-Backend) » [Análisis FODA](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Analisis-Backend-Framework)
 
+# Análisis FODA para Framework a utilizar en Backend
 ## Python
 
 | | **Fortalezas** | **Debilidades** |
