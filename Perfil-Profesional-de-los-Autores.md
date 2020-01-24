@@ -35,7 +35,7 @@ Entre su experiencia profesional, se desempeña en la actualidad como profesor a
 <br/><br/>
 
 
-<img align="left" src="https://icon-library.net/images/avatar-icon-images/avatar-icon-images-4.jpg" height="150" width="150"/>
+<img align="left" src="https://github.com/E-Rosendo/mvc-manual-dcyt/blob/master/Resources/avatar-icon-images-4.jpg" height="150" width="150"/>
 
 >**Ingeniero Electrónico**. Apasionado por la programación, y las nuevas tecnologías. Siempre interesado en aprender y aplicar mis conocimientos a resolver nuevos problemas. Actualmente me desempeño como Analista Programador en Gálac Software, desarrollando y manteniendo el Sistema administrativo SAW utilizando tecnologías como C#, WPF, VB6, Active Reports, y Sql Server. Particularmente interesado por las buenas prácticas de programación, la arquitectura de software y las metodologías ágiles. 
 
