@@ -48,4 +48,4 @@ A continuación, tenemos una descripción general y una comparación de las opci
 **Conclusiones**
 
 Para la selección de un sistema de control de versiones, ya sea Centralizado ó Distribuido, dependerá de los recursos (económicos, hardware y de personal) con que cuente el grupo de desarrollo, ademas de la experiencia en el uso de este tipo de herramientas, así como también la complejidad en su uso, son factores que inciden en la selección. 
-Pero sin lugar a dudas es de valiosa cuantía su uso en entornos de desarrollo, por que permite llevar un registro histórico de la evolución de los diversas piezas de software que se van desarrollando
+Pero sin lugar a dudas es de valiosa cuantía su uso en entornos de desarrollo, por que permite llevar un registro histórico de la evolución de los diversos desarrollos de software de un proyecto.
