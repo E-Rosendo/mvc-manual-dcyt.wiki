@@ -20,7 +20,7 @@
 
 # Firebird
 
-| | Fortalezas | Debilidades |
+| | **Fortalezas** | **Debilidades** |
 |--|--|--|
 **Análisis Interno** | <ul><li>Ejecutable pequeño, con requerimientos de hardware bajos</li><li>Sistema multiplataforma</li><li>Pleno soporte del estándar SQL-92, tanto de sintaxis como de tipos de datos</li><li>Completo lenguaje para la escritura de disparadores y procedimientos almacenados denominado PSQL</li><li>Versión autoejecutable, sin instalación, excelente para la creación de catálogos en CD-ROM y para crear versiones de evaluación de algunas aplicaciones</li></ul> | <ul><li>Medianamente escalable</li><li>Solamente puede acceder a bases de datos de FireBird/interbase 6 con el dialecto 1 de SQL</li><li>Si alguna conexión de red o programa cliente tiene un problema puede dañar el archivo de datos, ya que lo está abriendo directamente</li></ul>
 | | **Oportunidades** | **Amenazas** |
@@ -30,4 +30,4 @@
 
 Todos los SGBD mencionados, poseen cualidades y debilidades, la elección por uno de ellos en un proyecto de desarrollo de software, lo determinaran los requerimientos o naturaleza del proyecto y la experiencia que posean cada uno los integrantes del proyecto. 
 
-Para nuestros casos de estudio, seleccionaremos **PostgreSQL**, por su facilidad y experiencia que poseen los autores de esta propuesta de Metodología, lo que permitirá exponer la versatilidad en el uso de este SGBD en la aplicación del patrón MVC a traves de las diversas programaciones de funciones, triggers y demás funcionalidades que son propias de PostgreSQL.
+Para nuestros casos de estudio, seleccionaremos **PostgreSQL**, por su facilidad y experiencia que poseen los autores de esta propuesta de Metodología, lo que permitirá exponer la versatilidad en el uso de este SGBD en la aplicación del patrón MVC a través de las diversas programaciones de funciones, triggers y demás funcionalidades que son propias de PostgreSQL.
