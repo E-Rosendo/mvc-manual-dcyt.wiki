@@ -28,4 +28,6 @@
 
 **Conclusiones**
 
-Todos los SGBD mencionados, poseen cualidades y debilidades, la elección por uno de ellos en un proyecto de desarrollo de software, lo determinaran los requerimientos o naturaleza del proyecto y la experiencia que posean cada uno los integrantes del proyecto. Ahora bien para nuestros casos de estudio, seleccionaremos PostgreSQL, por su facilidad y experiencia que poseen los autores de esta propuesta de Metodología, lo que permitirá exponer la versatilidad en el uso de este SGBD en la aplicación del patrón MVC.
+Todos los SGBD mencionados, poseen cualidades y debilidades, la elección por uno de ellos en un proyecto de desarrollo de software, lo determinaran los requerimientos o naturaleza del proyecto y la experiencia que posean cada uno los integrantes del proyecto. 
+
+Para nuestros casos de estudio, seleccionaremos **PostgreSQL**, por su facilidad y experiencia que poseen los autores de esta propuesta de Metodología, lo que permitirá exponer la versatilidad en el uso de este SGBD en la aplicación del patrón MVC a traves de las diversas programaciones de funciones, triggers y demás funcionalidades que son propias de PostgreSQL.
