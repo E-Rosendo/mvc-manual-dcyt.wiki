@@ -25,3 +25,7 @@ Análisis Externo | <ul><li>Ofrece amplias funcionalidades a través de las list
 Análisis Interno | <ul><li>Ejecutable pequeño, con requerimientos de hardware bajos</li><li>Sistema multiplataforma</li><li>Pleno soporte del estándar SQL-92, tanto de sintaxis como de tipos de datos</li><li>Completo lenguaje para la escritura de disparadores y procedimientos almacenados denominado PSQL</li><li>Versión autoejecutable, sin instalación, excelente para la creación de catálogos en CD-ROM y para crear versiones de evaluación de algunas aplicaciones</li></ul> | <ul><li>Medianamente escalable</li><li>Solamente puede acceder a bases de datos de FireBird/interbase 6 con el dialecto 1 de SQL</li><li>Si alguna conexión de red o programa cliente tiene un problema puede dañar el archivo de datos, ya que lo está abriendo directamente</li></ul>
 | | Oportunidades | Amenazas |
 Análisis Externo | <ul><li>Actualmente, en nuestros equipos se está imponiendo el uso de las arquitecturas de 64 bits, ya que se están convirtiendo en la norma para los fabricantes y desarrolladores de todo tipo y entorno, es allí en donde Firebird pudiese encontrar una oportunidad; ya que tiene alta funcionalidad y peculiaridades resaltables en esta arquitectura, como gestión de memoria y creación de copias de seguridad</li></ul> | <ul><li>Alta competitividad e innovación</li></ul>
+
+**Recomendaciones**
+
+Para nuestros casos de estudios, seleccionaremos como DBMS PostgreSQL, para mostrar los desarrollos a nivel del Modelo
