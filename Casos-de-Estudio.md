@@ -6,7 +6,7 @@ Como punto de partida para la redacción de este manual se ha decido tomar en cu
 
 A continuación, se listan cada uno de los casos de estudio:
 
-* [[CobraFacilYa|https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Caso-de-Estudio-1]]
+* [[CobraFacilYa|https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Caso-de-Estudio-1-CobraFacilYa]]
 * [[SIMS|https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Caso-de-Estudio-2]]
 * [[Caso 3|https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Caso-de-Estudio-3]]
 
