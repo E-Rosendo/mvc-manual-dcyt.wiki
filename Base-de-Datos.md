@@ -30,4 +30,7 @@ Un sistema de gestión de bases de datos `(SGBD)` o DataBase Management System `
 </p>
 
 **Recomendaciones**
-De acuerdo a lo antes expuesto, es importante que ustedes amigos lectores, comprendan la importancia sobre la elección de un buen DBMS y que se adapte a las necesidades durante el desarrollo de una aplicación sin importar las dimensiones de este, puesto que lo más importante es garantizar la seguridad e integridad de los datos que va a procesar la aplicación.
+
+De acuerdo a lo antes expuesto, es importante que ustedes amigos lectores, comprendan la importancia sobre la elección de un buen **DBMS** que se adapte a las necesidades de la aplicación a desarrollar, sin importar las dimensiones de este, puesto que lo más importante es garantizar la seguridad e integridad de los datos que va a procesar la aplicación, ademas que provea facilidad en el acceso a los datos, que se disponga de soporte en caso de fallas y que permita también una sencilla  administración del gestor.
+
+También hay que tomar en cuenta que las ventajas que pueda brindar un DBMS en relación a su integración con áreas como el DataWarehouse y Data Mining por nombrar algunas, puesto que los datos que almacene puedan ser explotados a través de otras herramientas que le permitan a cualquier organización sacar al máximo el provecho de estos y que se conviertan en ventajas para el crecimiento de la empresa.
