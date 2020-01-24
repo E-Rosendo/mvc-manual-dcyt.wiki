@@ -4,10 +4,10 @@
 
 ## PostgreSQL
 
-| | Fortalezas | Debilidades |
+| | **Fortalezas** | **Debilidades** |
 |--|--|--|
 Análisis Interno | <ul><li>Tiene 5 lenguajes procedurales</li><li>Es posible desarrollar tus propios tipos de datos</li><li>Licencia BSD</li><li>Soporta búsquedas de texto completo e índices</li><li>Instalación ilimitada y gratuita</li><li>Sistema multiplataforma</li><li>Gran escalabilidad</li><li>Se puede aprovechar su código fuente para compilarlo y adaptarlo a un hardware específico</li><li>Permite realizar configuraciones avanzadas que facilitan su administración</li></ul> | <ul><li>Es relativamente lento en inserciones y actualizaciones en bases de datos pequeñas</li><li>No tiene soporte oficial, por lo que al presentarse problemas en alguna BD o el gestor en sí se corre el riesgo de pérdida total de datos, por lo que requiere una correcta administración y resguardo de datos</li></ul>
-| | Oportunidades | Amenazas |
+| | **Oportunidades** | **Amenazas** |
 Análisis Externo | <ul><li>Puede estar al alcance de más usuarios al ser gratuito</li><li>Rentabilidad en instalaciones a gran escala</li></ul> | <ul><li>El cese de uso por parte de usuarios que requieran más potencia (en cuanto a almacenaje, compresión y respaldo de datos)</li></ul>
 
 ## MySQL
