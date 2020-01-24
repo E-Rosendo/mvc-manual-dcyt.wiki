@@ -13,7 +13,7 @@
   * [Frontend](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Comparación-de-Frameworks-para-utilizar-en-el-Frontend)
     * [Análisis FODA](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Analisis-Frontend-Framework)
   * [Gestores BD](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Gestores-de-Bases-de-Datos)
-    * [Análisis FODA](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Analisis-Gestores-Db)
+    * [Análisis FODA](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Análisis-Gestores-BD)
   * [Casos de Estudio](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Casos-de-Estudio)
     * [Caso 1. CobraFacilYa](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Caso-de-Estudio-1-CobraFacilYa)
       * [Modelo](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Caso-de-Estudio-1-Modelo)
