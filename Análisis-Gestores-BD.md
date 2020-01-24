@@ -12,7 +12,7 @@
 
 ## MySQL
 
-| | Fortalezas | Debilidades |
+| | **Fortalezas** | **Debilidades** |
 |--|--|--|
 **Análisis Interno** | <ul><li>Ofrece alto rendimiento y rapidez</li><li>Ofrece gran escalabilidad</li><li>Posibilidad de crear y configurar usuarios asignando a cada uno de ellos permisos diferentes</li><li>Sistema multiplataforma</li><li>Posibilidad de ejecutar conjuntos de instrucciones guardadas en ficheros externos a la base de datos</li><li>Facilidad de importación y exportación de datos, incluso de la base de datos completa</li><li>Agrupación de transacciones, reuniendo múltiples transacciones de varias conexiones para incrementar el número de transacciones por segundo</li><li>Cuenta con soporte a los socios comerciales y usuarios de la comunidad MySQL y da solución a los problemas encontrados por los usuarios a través de la empresa MySQL AB</li><li>No se necesita disponer de Hardware o Software de alto rendimiento para la ejecución del programa, por lo que es una excelente opción empresarial</li></ul>| <ul><li>Puede provocar problemas de integridad en entornos de alta concurrencia en la modificación de escritura en la BD</li><li>No es el más intuitivo de los programas que existen actualmente para todos los tipos de desarrollos</li></ul>
 | | Oportunidades | Amenazas |
