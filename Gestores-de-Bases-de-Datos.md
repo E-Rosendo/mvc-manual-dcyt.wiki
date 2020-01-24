@@ -1,7 +1,7 @@
 [Home](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki) » [Gestores de Bases de Datos](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Comparación-de-Gestores-para-utilizar-con-la-Base-de-datos)
 
 
-Para la presente propuesta, hemos considerado los siguientes SGBD, los cuales fueron sometidos a una análisis FODA, que nos permita tener una visión clara y objetiva para seleccionar el que se adapte a las necesidades de desarrollo, a continuación se mencionan:
+Para la presente propuesta, hemos considerado los siguientes SGBD:
 <p align="center">
 <table align="left">
   <tr>
@@ -34,3 +34,5 @@ Para la presente propuesta, hemos considerado los siguientes SGBD, los cuales fu
   </tr>
 </table>
 
+
+Estos SGBD fueron sometidos a una análisis, haciendo uso de la herramienta **FODA**, que nos permita tener una visión clara y objetiva para seleccionar el que se adapte a las necesidades de desarrollo de los casos de estudios presentados y que les permita a ustedes dilucidar el como realizaran la selección de una base de datos en futuros desarrollos de aplicaciones.
