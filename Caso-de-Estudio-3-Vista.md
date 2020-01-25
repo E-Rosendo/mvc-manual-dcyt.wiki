@@ -7,5 +7,5 @@
 
 
 <p align="center">
-  <img src="https://github.com/E-Rosendo/mvc-manual-dcyt/blob/master/Resources/EmptyTaskList.JPG">
+  <img src="https://github.com/E-Rosendo/mvc-manual-dcyt/blob/master/Resources/TaskListEmpty.JPG">
 </p>
