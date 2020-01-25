@@ -13,7 +13,7 @@ A continuación, se muestra los elementos presentes en esta vista del caso de es
   <img src="https://github.com/E-Rosendo/mvc-manual-dcyt/blob/master/Resources/code-fragments/img-2.PNG">
 </p>
 
-El código `HTML` correspondiente a la vista de registro es el siguiente:
+Para el estudio del código `HTML` correspondiente a la vista de registro, se considerara solo un extracto que nos permita ilustrar el uso de las ventajas del lenguaje de marcado. El extracto que se muestra a continuacion considera 4 campos del formulario mostrado.
 
 
 ```html
@@ -60,6 +60,17 @@ El código `HTML` correspondiente a la vista de registro es el siguiente:
          <textarea class="form-control" data-pg-name="Observaciones" id="Observaciones" name="Observaciones" 
            placeholder="Háblenos de sus necesidades y expectativas con CobraFacilYA" rows="3"></textarea>
          <div class="invalid-feedback ">Ofrézcanos información relevante para el servicio a obtener</div>
+        </div>
+
+       <div class="row justify-content-center col-12 border mb-2 pb-1">
+         <div class="alert alert-primary col-8 mb-0 mt-2" role="alert">Datos para contacto / soporte técnico, o para casos de recuperación de la cuenta / pérdida de claves de acceso
+         </div>
+         <div class="col-12 col-md-8">
+           <label for="Email">Email</label>
+           <input class="form-control" data-pg-name="Email" id="Email" name="Email" placeholder="Correo electrónico" type="email" required="">
+           <div class="invalid-feedback ">Introduzca su Email... por este medio podrá recuperar los datos de su cuenta (Login+Password)
+           </div>
+          </div>
         </div>
       </div>
     </div>
