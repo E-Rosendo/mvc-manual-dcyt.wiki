@@ -8,5 +8,5 @@ A continuación, se listan cada uno de los casos de estudio:
 
 * [[CobraFacilYa|https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Caso-de-Estudio-1-CobraFacilYa]]
 * [[SIMS|https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Caso-de-Estudio-2]]
-* [[Caso 3|https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Caso-de-Estudio-3]]
+* [[TaskList|https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Caso-de-Estudio-3]]
 
