@@ -17,17 +17,17 @@ Para la presente propuesta, hemos considerado los siguientes SGBD:
   </tr>
   <tr>
     <td align=center>
-     <a href="https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Analisis-Gestores-Db">
+     <a href="https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Análisis-Gestores-BD">
      PostgreSQL
      </a>
     </td>
     <td align=center>
-    <a href="https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Analisis-Gestores-Db">
+    <a href="https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Análisis-Gestores-BD">
     MySQL
     </a>
     </td>
     <td align=center>
-    <a href="https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Analisis-Gestores-Db">
+    <a href="https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Análisis-Gestores-BD">
     Firebird
     </a>
     </td>
