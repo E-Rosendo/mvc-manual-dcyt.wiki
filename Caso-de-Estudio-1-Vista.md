@@ -13,7 +13,7 @@ A continuación, se muestra los elementos presentes en esta vista del caso de es
   <img src="https://github.com/E-Rosendo/mvc-manual-dcyt/blob/master/Resources/code-fragments/img-2.PNG">
 </p>
 
-como se puede apreciar en la imagen esta vista consiste en un formulario que contiene 9 campos. Para el estudio del código `HTML` correspondiente a la vista de registro, se considerara solo un extracto que nos permita ilustrar  las ventajas del lenguaje de marcado. El extracto que se muestra a continuación considera solo 4 campos del formulario mostrado.
+como se puede apreciar en la imagen, esta vista consiste en un formulario que contiene 9 campos. Para el estudio del código `HTML` correspondiente a la vista de registro, se considerara solo un extracto que nos permita ilustrar  las ventajas del lenguaje de marcado. El extracto que se muestra a continuación considera solo 4 campos del formulario mostrado.
 
 
 ```html
@@ -86,23 +86,27 @@ como se puede apreciar en la imagen esta vista consiste en un formulario que con
 ```
 
 
-## Formularios HTML
+Este formulario HTML es el punto principal de interacción entre un usuario y el sitio web, ya que le permite realizar registro de una empresa desde un en un formato adecuado para interactuar. En el codigo HTML anterior resalta la etiqueta `<form>`, a continuacion se muestra nuevamente:
 
-Los formularios HTML son uno de los puntos principales de interacción entre un usuario y un sitio web o aplicación. Ellos permiten a los usuarios enviar información a un sitio web. La mayor parte de las veces se envía información a un servidor web, pero la página web también puede interceptarla para usarla por su lado.
+```HTML
 
-Un formulario HTML está hecho de uno o más widgets. Estos widgets pueden ser campos de texto (de una linea o multilínea), cajas de selección, botones, checkboxes, o botones de radio. La mayoría del tiempo, estos widgets están junto a un label que describe su propósito.
+<form action="php/Cntrlr.php" class="was-validated text-body justify-content-center d-flex" data-pg-name="frmEMP_Edit" enctype="multipart/form-data" id="frmEMP_Edit" method="post" name="frmEMP_Edit" role="form" data-toggle="modal">
+
+```
+
+En esta etiqueta se presentan varios atributos que definen como se esta comportando este formulario y su relación con el controlador de la aplicación Web. En este caso, el atributo `action` define que la información recolectada en los campos de la vista deben ser procesados por Cntrlr.php y el atributo `method` define que la informacion sera enviada con el método POST.
+
+
+>Aunque todos sus atributos son opcionales, se considera una buena práctica que siempre al menos los atributos action y method se encuentren presentes.
+
 
 ### El elemento `<form>`
 
 Todos los formularios HTML comienzan con el elemento `<form>` de la siguiente forma:
 
-```HTML
-<form action="/my-handling-form-page" method="post">
 
-</form>
-```
 
-Este elemento define formalmente un formulario. Es un contenedor como lo son `<div>` o `<p>`, pero también soporta algunos atributos específicos para configurar la forma en que el formulario se comporta. Todos sus atributos son opcionales pero se considera una buena práctica que siempre al menos el los atributos action y method se encuentren presentes.
+Este elemento define formalmente un formulario. Es un contenedor como lo son `<div>` o `<p>`, pero también soporta algunos atributos específicos para configurar la forma en que el formulario se comporta. 
 
 * El atributo action define la locación (una URL) desde donde la información recolectada por el formulario debería enviarse.
 * El atributo method define con que método HTTP se enviará la información (puede ser "get" o "post"). 
