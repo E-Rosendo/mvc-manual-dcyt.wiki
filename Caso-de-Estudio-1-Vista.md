@@ -112,7 +112,7 @@ En esta etiqueta se presentan varios atributos que definen como se esta comporta
 Los elementos `<div>` están allí para estructurar nuestro código de forma conveniente y poder darles estilos de una forma más sencilla. Puedes notar el uso de atributo **for** en todos los elementos `<label>`; es la forma correcta de unir un label a un widget en un formulario. Este atributo referencia el id del widget correspondiente. Hay algunos beneficios de hacer esto. El más obvio es permitir al usuario hacer click en el label para activar el widget correspondiente.
 
 
-```
+```html
 <label for="Nombre">Nombre</label>
 <input class="form-control" data-pg-name="Nombre" id="Nombre" name="Nombre" placeholder="Su nombre o el de su 
 comercio/empresa" onchange="NombreChange()" required="" type="text">
