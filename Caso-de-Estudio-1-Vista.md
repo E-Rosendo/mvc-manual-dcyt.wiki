@@ -13,7 +13,7 @@ A continuación, se muestra los elementos presentes en esta vista del caso de es
   <img src="https://github.com/E-Rosendo/mvc-manual-dcyt/blob/master/Resources/code-fragments/img-2.PNG">
 </p>
 
-Para el estudio del código `HTML` correspondiente a la vista de registro, se considerara solo un extracto que nos permita ilustrar el uso de las ventajas del lenguaje de marcado. El extracto que se muestra a continuacion considera 4 campos del formulario mostrado.
+como se puede apreciar en la imagen esta vista consiste en un formulario que contiene 9 campos. Para el estudio del código `HTML` correspondiente a la vista de registro, se considerara solo un extracto que nos permita ilustrar  las ventajas del lenguaje de marcado. El extracto que se muestra a continuación considera solo 4 campos del formulario mostrado.
 
 
 ```html
@@ -84,8 +84,6 @@ Para el estudio del código `HTML` correspondiente a la vista de registro, se co
 </form>
 
 ```
-
-como se puede apreciar en la imagen esta vista consiste en un formulario que contiene 9 campos. Explicaremos su estructura a continuacion:
 
 
 ## Formularios HTML
