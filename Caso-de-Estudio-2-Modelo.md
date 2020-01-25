@@ -1,6 +1,6 @@
 [Home](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki) » [Casos de Estudio](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Casos-de-Estudio) » [Caso 2. SIMS](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Caso-de-Estudio-2) » [Modelo](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Caso-de-Estudio-2-Modelo)
 
-# Modelo
+# **Modelo**
  
 En esta sección igualmente usaremos [PgAdmin 4, Version 4.15](https://www.pgadmin.org/docs/pgadmin4/4.15/index.html), como herramienta para el trabajo con el DBMS PostgreSQL Versión 12.
 
@@ -70,6 +70,7 @@ Nos centraremos en actualizar el campo **quantity** de la tabla **home_inventory
 * En caso de INSERT ó UPDATE, el trigger disminuira el valor del campo **quantity** de la tabla **home_inventory**, de acuerdo al valor del campo **inventory_quantity** que se este insertando ó actualizando.
 * En caso de DELETE, el trigger aumentara el valor del campo **quantity** en la tabla **home_inventory**, de acuerdo al valor del campo **inventory_quantity** del registro correspondiente que este siendo objeto de eliminación.
 
+# **Actualización a través de Triggers**
 A continuación les mostramos la definición del trigger **tgr_actualizar_cantidad** que se definió sobre la tabla **home_transaction_line_detail**:
 
 ```sql
@@ -125,6 +126,8 @@ END;
 $body$
 LANGUAGE 'plpgsql' VOLATILE CALLED ON NULL INPUT SECURITY INVOKER;
 ```
+
+# **Actualización de Datos*
 Para el registro de un despacho, la aplicación hará la invocación de la función **fnc_registra_despacho**, de la siguiente forma:
 ```sql
 SELECT fnc_registra_despacho (3,'ABASTO IMPERIAL',17,TRUE,1,1,1,93150,1);
