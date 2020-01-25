@@ -1,7 +1,7 @@
 [Home](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki) » [Casos de Estudio](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Casos-de-Estudio) » [Caso 1. CobraFacilYa](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Caso-de-Estudio-1-CobraFacilYa) » [Vista](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Caso-de-Estudio-1-Vista)
 
 
-Con la finalidad de mantener coherencia con las ideas expuestas es la descripción del [modelo](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Caso-de-Estudio-1-Modelo) para este caso de estudio, se decidió considerar la etapa de registro ya que, la información solicitada en esta forma es registrada en la tabla *tbempresa* de la base de datos.
+Con la finalidad de mantener coherencia con las ideas expuestas es la descripción del [modelo](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Caso-de-Estudio-1-Modelo) para este caso de estudio, se decidió considerar la etapa de registro ya que, la información solicitada en esta forma es registrada en la tabla **tbempresa** de la base de datos.
 
 Para el análisis de la vista usaremos las herramientas de desarrollo de Google Chrome mientras que para su diseño se puede utilizar el editor de código [Visual Studio Code](https://code.visualstudio.com), el cual no es limitativo, ya que para este trabajo se puede utilizar un Entorno de desarrollo integrado( [PHPStorm](https://www.jetbrains.com/es-es/phpstorm/), [WebStorm](https://www.jetbrains.com/es-es/webstorm/)) o Website Builders( [Pinegrow](https://pinegrow.com), [CoffeeCup Free HTML Editor](https://www.coffeecup.com/free-editor/), [Joomla](https://www.joomla.org)) .
 
@@ -103,12 +103,14 @@ Este formulario HTML es el punto principal de interacción entre un usuario y el
 
 ```
 
-En esta etiqueta se presentan varios atributos que definen como se esta comportando este formulario y su relación con el controlador de la aplicación Web. En este caso, el atributo *action* define que la información recolectada en los campos de la vista deben ser procesados por *Cntrlr.php* y el atributo *method* define que la información sera enviada con el método POST.
+En esta etiqueta se presentan varios atributos que definen como se esta comportando este formulario y su relación con el controlador de la aplicación Web. En este caso, el atributo **action** define que la información recolectada en los campos de la vista deben ser procesados por **Cntrlr.php** y el atributo **method** define que la información sera enviada con el método POST.
 
 
->Aunque todos sus atributos son opcionales, se considera una buena práctica que siempre al menos los atributos action y method se encuentren presentes.`
+>Aunque todos sus atributos son opcionales, se considera una buena práctica que siempre al menos los atributos **action** y **method** se encuentren presentes.`
 
-Los elementos `<div>` están allí para estructurar nuestro código de forma conveniente y poder darles estilos de una forma más sencilla. Puedes notar el uso de atributo *for* en todos los elementos `<label>`; es la forma correcta de unir un label a un widget en un formulario. Este atributo referencia el id del widget correspondiente. Hay algunos beneficios de hacer esto. El más obvio es permitir al usuario hacer click en el label para activar el widget correspondiente.
+
+Los elementos `<div>` están allí para estructurar nuestro código de forma conveniente y poder darles estilos de una forma más sencilla. Puedes notar el uso de atributo **for** en todos los elementos `<label>`; es la forma correcta de unir un label a un widget en un formulario. Este atributo referencia el id del widget correspondiente. Hay algunos beneficios de hacer esto. El más obvio es permitir al usuario hacer click en el label para activar el widget correspondiente.
+
 
 ```
 <label for="Nombre">Nombre</label>
@@ -116,15 +118,20 @@ Los elementos `<div>` están allí para estructurar nuestro código de forma con
 comercio/empresa" onchange="NombreChange()" required="" type="text">
 ```
 
+
 En el elemento `<input>`, el atributo mas importante es *type*. Este atributo es sumamente importante porque define la forma en que el elemento `<input>` se comporta. En nuestro ejemplo usamos únicamente el valor text - el valor por defecto de este atributo. Es importante notar que cada cada uno de los campos del formulario tiene un atributo identificador que coincide con el nombre asignado a las filas de la tabla  *tbempresa*, esta convención permite que el mapeo de datos hacia el modelo ocurra con mayor facilidad.
 
+
 Ejemplo de etiqueta input:
+
 
 ```html
 <input class="form-control" data-pg-name="Email" id="Email" name="Email" placeholder="Correo electrónico" type="email" required="">
 ```
 
+
 Para definir el valor por defecto de un elemento `<input>` debes usar el atributo *value*, en el codigo `HTML` de la vista se puede notar que este atributo se esta utilizando en algunos campos del formulario, y aunque estos no sean visibles ya que asignan el valor hidden al atributo *type*, son enviados junto a los datos visibles para que sean procesados en el controlador de la aplicación. A continuación, se muestran los campos mencionados anteriormente.
+
 
 ```html
 <div class="form-group">
