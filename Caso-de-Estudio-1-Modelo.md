@@ -29,7 +29,7 @@ Como pueden observar en la definición de la tabla **tbempresa**, hemos usado ti
 
 Un Dominio, es esencialmente un tipo de datos con restricciones opcionales (restricciones en el conjunto de valores permitidos).
 
-**Dominio _d_ci_rif_**
+# **Dominio _d_ci_rif_**
 
 Para este Dominio, lo definimos de manera que el formato permitido para el campo ci_rif de la table tbeempresa, sea por ejemplo: **G457896512**, donde ademas se validara, que el valor que se desee guardar en este campo, cumpla con las siguientes condiciones:
 1. La primera letra debe comenzar solamente por: V, E, J ó G.
@@ -69,7 +69,7 @@ V1234567890|
 Hay que destacar que lo anterior es una emulación de como manejara la base de datos el no cumplimiento de la restricción definida en el dominio, cuando se intente insertar o actualizar un valor en cualquier campo que se definan como tipo _**d_ci_rif**_.
 
 
-**Validación a través de Triggers**
+# **Validación a través de Triggers**
 
 PostgreSQL, permite el uso de la funcionalidad de **Triggers** o **Disparadores**. Un disparador no es otra cosa que una acción definida en una tabla de nuestra base de datos y ejecutada automáticamente por una función programada por nosotros. Esta acción se activará, según la definamos, cuando realicemos un INSERT, un UPDATE ó un DELETE en alguna tabla.
 
@@ -153,13 +153,13 @@ Query returned successfully in 72 msec.
 ```
 A pesar que en este caso, se intenta cambiar solo el valor del campo _password_, al invocarse el llamado a la función _comparar_passwords _a través del trigger, no se interrumpe la ejecución del comando UPDATE, sino que lo ejecuta pero no permite la actualizacion de los campos, es por esto que en el resultado indica **_UPDATE 0_**.
 
-**Protección de Datos**
+# **Protección de Datos**
 
 Una de las bondades del esquema MVC, es que al nivel del Modelo, podemos proteger toda la data que vamos a almacenar en la BD de cualquier aplicación, para este caso de estudio mostraremos como a través de funciones en PostgreSQL, podremos  blindar nuestros datos.
 
 Para esto mostraremos las funciones creadas para la Inserción, Actualización y Eliminación de registros de la tabla tbempresa.
 
-**Inserción de registros de la tabla tbempresa**
+## **Inserción de registros de la tabla tbempresa**
 ```sql
 
 CREATE OR REPLACE FUNCTION "fnc_registra_empresa" (d_identificador,d_text80 ,d_text12,d_text300, d_nro_tlf,d_nro_tlf,d_email,d_text80,d_text300,d_text12,d_emp_tipocuenta,d_emp_tipodescarga,d_ci_rif,d_text20,d_text20) 
@@ -193,7 +193,7 @@ $body$
 LANGUAGE 'plpgsql' VOLATILE CALLED ON NULL INPUT SECURITY INVOKER;
 
 ```
-**Actualización de registros de la tabla tbempresa**
+## **Actualización de registros de la tabla tbempresa**
 
 ```sql
 CREATE OR REPLACE FUNCTION "fnc_actualiza_empresa" (d_identificador,d_text80 ,d_text12,d_text300, d_nro_tlf,d_nro_tlf,d_email,d_text80,d_text300,d_text12,d_emp_tipocuenta,d_emp_tipodescarga,d_ci_rif,d_text20,d_text20) 
@@ -230,7 +230,7 @@ $body$
 LANGUAGE 'plpgsql' VOLATILE CALLED ON NULL INPUT SECURITY INVOKER;
 
 ```
-**Eliminación de registros de la tabla tbempresa**
+## **Eliminación de registros de la tabla tbempresa**
 ```sql
 
 CREATE OR REPLACE FUNCTION "fnc_elimina_empresa" (d_identificador) 
@@ -249,3 +249,4 @@ $body$
 LANGUAGE 'plpgsql' VOLATILE CALLED ON NULL INPUT SECURITY INVOKER;
 
 ```
+# **Sugerencias**
