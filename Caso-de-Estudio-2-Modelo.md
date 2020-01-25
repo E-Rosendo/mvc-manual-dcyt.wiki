@@ -99,7 +99,7 @@ CREATE OR REPLACE FUNCTION actualizar_cantidad() RETURNS TRIGGER AS $actualizar_
 $actualizar_cantidad$ LANGUAGE plpgsql;
 ```
 # **Actualización de Datos*
-Ahora para el registro de datos de despachos, el mismo se realizara mediante la llamada a la función **fnc_registra_despacho** que de acuerdo a los parámetros que son pasados, realiza el registro en las tablas **home_transaction** y **home_transaction_line_detail**:
+Ahora para el registro de datos de despachos, se realizará mediante la llamada a la función **fnc_registra_despacho** que de acuerdo a los parámetros que son pasados a esta, se ejecuta el registro en las tablas **home_transaction** y **home_transaction_line_detail**:
 ```sql
 CREATE OR REPLACE FUNCTION "fnc_registra_despacho" (integer, character varying, integer,boolean,integer,integer,integer,integer,integer) RETURNS boolean AS
 $body$
@@ -139,7 +139,7 @@ Antes de la ejecución de la función **fnc_registra_despacho**, se muestra el c
 
 <img src="https://github.com/E-Rosendo/mvc-manual-dcyt/blob/master/Resources/transaction_ld1.JPG"/>
 
-Una vez que es ejecutada el llamado de **fnc_registra_despacho** como se indicó anteriormente, cuando esta función pase a la sección de  realizar el registro sobre la tabla **home_transaction_line_detail**, se ejecutara el trigger **tgr_actualizar_cantidad**, puesto que recuerden que se está realizando una transacción de tipo INSERT.
+Una vez que es ejecutada el llamado de **fnc_registra_despacho** como se indicó anteriormente, cuando esta función pase a la sección de  realizar el registro sobre la tabla **home_transaction_line_detail**, se ejecutará el trigger **tgr_actualizar_cantidad**, puesto que recuerden que se está realizando una transacción de tipo INSERT.
 
 <img src="https://github.com/E-Rosendo/mvc-manual-dcyt/blob/master/Resources/ejecucion_fnc1.JPG" align="left" />
 
