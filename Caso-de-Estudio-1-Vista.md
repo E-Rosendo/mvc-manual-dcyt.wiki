@@ -65,16 +65,19 @@ Para el estudio del código `HTML` correspondiente a la vista de registro, se co
         </div>
 
        <div class="row justify-content-center col-12 border mb-2 pb-1">
-         <div class="alert alert-primary col-8 mb-0 mt-2" role="alert">Datos para contacto / soporte técnico, o para casos de recuperación de la cuenta / pérdida de claves de acceso
+         <div class="alert alert-primary col-8 mb-0 mt-2" role="alert">
+           Datos para contacto / soporte técnico, o para casos de recuperación de la cuenta / pérdida de claves de 
+           acceso
          </div>
          <div class="col-12 col-md-8">
            <label for="Email">Email</label>
            <input class="form-control" data-pg-name="Email" id="Email" name="Email" placeholder="Correo electrónico" type="email" required="">
-           <div class="invalid-feedback ">Introduzca su Email... por este medio podrá recuperar los datos de su cuenta (Login+Password)
+           <div class="invalid-feedback ">
+             Introduzca su Email... por este medio podrá recuperar los datos de su cuenta (Login+Password)
            </div>
           </div>
-
         </div>
+
       </div>
     </div>
   </fieldset>
