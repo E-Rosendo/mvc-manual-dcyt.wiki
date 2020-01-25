@@ -251,4 +251,4 @@ LANGUAGE 'plpgsql' VOLATILE CALLED ON NULL INPUT SECURITY INVOKER;
 ```
 # **Sugerencias**
 
-Como se mostró en este caso, el uso de las funcionalidades que ofrece PostgreSQL, para garantizar la integridad e independencia de la data, sin intervención del aplicativo, para realizar validaciones de Datos ya que hicimos el uso de Dominios y Triggers para este fin, ademas de la manipulación directa de los datos, mediante funciones, con todo esto, logramos la independencia y los datos no son manipulados directamente desde la aplicación, sino que aplicando el MVC, 
+Como se mostró en este caso, el uso de las funcionalidades que ofrece PostgreSQL, para garantizar la integridad e independencia de la data, sin intervención directa del aplicativo, puesto que para realizar validaciones de datos mostramos el uso de Dominios y Triggers para este fin, ademas para la manipulación de los datos (Inserciones, Actualizaciones y Eliminaciones) se hizo a través de funciones, con todo esto, logramos la separación de los datos, de acuerdo a lo que sugiere la metodología MVC.
