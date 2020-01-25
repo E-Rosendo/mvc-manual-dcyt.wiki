@@ -20,6 +20,11 @@ El código `HTML` correspondiente a la vista de registro es el siguiente:
 
 <form action="php/Cntrlr.php" class="was-validated text-body justify-content-center d-flex" data-pg-name="frmEMP_Edit" enctype="multipart/form-data" id="frmEMP_Edit" method="post" name="frmEMP_Edit" role="form" data-toggle="modal">
   <fieldset id="frmEMP_Edit_fieldset">
+    <div class="form-group">
+        <input data-pg-name="Op" id="Op" name="Op" type="hidden" value="EMP_Edit">
+        <input data-pg-name="TipOp" id="TipOp" name="TipOp" type="hidden" value="add">
+        <input data-pg-name="idEMP" id="idEMP" name="idEMP" type="hidden" value="">
+    </div>
     <div class="container row justify-content-center p-3 ">
       
       <div class="col-12 col-md-8 d-flex justify-content-between">
