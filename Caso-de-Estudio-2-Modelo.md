@@ -66,11 +66,11 @@ CREATE TABLE public.home_transaction_line_detail
     CONSTRAINT pk_transaction_ld PRIMARY KEY (id, inventory_id, supplier_id)
 );
 ```
+# **Actualización a través de Triggers**
 Nos centraremos en actualizar el campo **quantity** de la tabla **home_inventory** para un articulo especifico, a través del uso de [Triggers](https://www.postgresql.org/docs/12/sql-createtrigger.html), para esto diseñamos un disparador, que se encargará de actualizar el campo **quantity**, para garantizar que este valor tan importante sea manipulado directamente desde la aplicación cuando se realicen registros de despachos, por lo que esto dependerá de la acción que se ejecute sobre la tabla **home_transaction_line_detail** ,en síntesis, se evaluará:
 * En caso de INSERT ó UPDATE, el trigger disminuira el valor del campo **quantity** de la tabla **home_inventory**, de acuerdo al valor del campo **inventory_quantity** que se este insertando ó actualizando.
 * En caso de DELETE, el trigger aumentara el valor del campo **quantity** en la tabla **home_inventory**, de acuerdo al valor del campo **inventory_quantity** del registro correspondiente que este siendo objeto de eliminación.
 
-# **Actualización a través de Triggers**
 A continuación les mostramos la definición del trigger **tgr_actualizar_cantidad** que se definió sobre la tabla **home_transaction_line_detail**:
 
 ```sql
@@ -98,6 +98,7 @@ CREATE OR REPLACE FUNCTION actualizar_cantidad() RETURNS TRIGGER AS $actualizar_
   END;
 $actualizar_cantidad$ LANGUAGE plpgsql;
 ```
+# **Actualización de Datos*
 Ahora para el registro de datos de despachos, el mismo se realizara mediante la llamada a la función **fnc_registra_despacho** que de acuerdo a los parámetros que son pasados, realiza el registro en las tablas **home_transaction** y **home_transaction_line_detail**:
 ```sql
 CREATE OR REPLACE FUNCTION "fnc_registra_despacho" (integer, character varying, integer,boolean,integer,integer,integer,integer,integer) RETURNS boolean AS
@@ -126,8 +127,6 @@ END;
 $body$
 LANGUAGE 'plpgsql' VOLATILE CALLED ON NULL INPUT SECURITY INVOKER;
 ```
-
-# **Actualización de Datos*
 Para el registro de un despacho, la aplicación hará la invocación de la función **fnc_registra_despacho**, de la siguiente forma:
 ```sql
 SELECT fnc_registra_despacho (3,'ABASTO IMPERIAL',17,TRUE,1,1,1,93150,1);
