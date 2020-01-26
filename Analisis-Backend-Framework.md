@@ -1,4 +1,8 @@
 [Home](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki) » [Backend](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Comparación-de-lenguajes-para-utilizar-en-el-Backend) » [Análisis FODA](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Analisis-Backend-Framework)
+<span style="float: right">
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &emsp;   &nbsp; &nbsp;<a href=https://mvc-wikia.herokuapp.com>Navegar al mapa del sitio</a>
+</span>
+
 
 # Análisis FODA para Framework a utilizar en Backend
 ## Python
