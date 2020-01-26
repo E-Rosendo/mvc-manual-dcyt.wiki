@@ -20,3 +20,6 @@ CREATE TABLE tasks (
 create INDEX tasks_user_id_foreign on tasks (user_id);
 
 ```
+# **Uso de Secuencias**
+
+En esta oportunidad mostraremos como generar el valor de la clave primaria para la tabla **tasks**, lo cual consistirá en crear una secuencia, que almacenara el valor que sera asignado al campo id, para evitar que este calculo de este valor se realice en la aplicación
