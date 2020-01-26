@@ -30,4 +30,29 @@ create sequence seq_tasks minvalue 0 maxvalue 9999999999999999 start 0 cycle;
 
 # **Actualización de Datos**
 
-En este caso de igual manera realizaremos la definición de funciones para la inserción de datos en la tabla tasks, que sera llamada a través del **Controlador **de la aplicación con sus respectivos parámetros para que se realice en su momento el registro de los datos que ingrese el usuario a través de la **Vista**
+En este caso de igual manera realizaremos la definición de funciones para la inserción de datos en la tabla tasks, que sera llamada a través del **Controlador **de la aplicación con sus respectivos parámetros para que se realice en su momento el registro de los datos que ingrese el usuario a través de la **Vista**. La definición de nuestra función es la siguiente:
+
+```sql
+CREATE OR REPLACE FUNCTION "fnc_insert_tasks" (integer, bigint, text,timestamp,timestamp) 
+RETURNS integer AS
+$body$
+DECLARE
+v_id alias for $1;
+v_user_id alias for $2;
+v_body alias for $3;
+v_created alias for $4;
+v_updated alias for $5;
+v_resultado integer;
+BEGIN
+v_resultado:=0;
+ INSERT INTO public.tasks ("id",user_id,body,created_at,updated_at)
+ VALUES (v_id,user_id,v_body,v_created,v_updated);
+	GET DIAGNOSTICS v_resultado = ROW_COUNT;
+RETURN v_resultado;
+END;
+$body$
+LANGUAGE 'plpgsql' VOLATILE CALLED ON NULL INPUT SECURITY INVOKER;
+
+```
+
+
