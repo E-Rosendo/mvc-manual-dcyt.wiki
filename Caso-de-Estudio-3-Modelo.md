@@ -53,5 +53,12 @@ $body$
 LANGUAGE 'plpgsql' VOLATILE CALLED ON NULL INPUT SECURITY INVOKER;
 
 ```
+En la función que se definió, recibirá como parámetros desde la aplicación los valores para los campos: user_id, body, created_at y updated_at, mientras que el valor del campo id, se establecerá de acuerdo al valor que le corresponde y que sera administrado por la secuencia seq_tasks; aquí presentamos como ejemplo el llamado a la función:
 
+```sql
+
+select fnc_insert_tasks(nextval('seq_tasks'),1,'Desarrollo de Api','2020-01-10','2020-01-10');
+select fnc_insert_tasks(nextval('seq_tasks'),2,'Corrección del manual','2020-01-18','2020-01-19');
+
+```
 
