@@ -8,10 +8,10 @@ Para la presente propuesta, hemos considerado los siguientes SGBD:
     <th><a href="https://www.postgresql.org/" target="_blank">
       <img src="https://github.com/E-Rosendo/mvc-manual-dcyt/blob/master/Resources/postgresql-logo.png"  width="250" height="200" align="center" />
     </a></th>
-    <th><a href="https://www.mysql.com/">
+    <th><a href="https://www.mysql.com/" target="_blank">
       <img src="https://github.com/E-Rosendo/mvc-manual-dcyt/blob/master/Resources/MySQL logo.png"  width="250" height="200" align="center" />
     </a></th>
-    <th><a href="https://firebirdsql.org/">
+    <th><a href="https://firebirdsql.org/" target="_blank">
       <img src="https://github.com/E-Rosendo/mvc-manual-dcyt/blob/master/Resources/Firebird_logo.svg.png"  width="250" height="200" align="center" />
     </a></th>
   </tr>
