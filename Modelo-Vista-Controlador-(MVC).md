@@ -1,5 +1,10 @@
 [Home](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki) » [Modelo Vista Controlador](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Modelo-Vista-Controlador-%28MVC%29)
+<span style="float: right">
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &emsp; &emsp; &emsp; &emsp;<a href=https://mvc-wikia.herokuapp.com>Navegar al mapa del sitio</a>
+</span>
+
 ![Esquema MVC](https://miro.medium.com/max/1068/1*stJhKliOuTpX6S2kVuIHNw.png)
+
 Es un patrón utilizado para construir las interfaces de usuario, siendo la aportación más importante de este patrón la separación de los componentes relacionados con los datos de la aplicación de los componentes de la interfaz de usuario. La separación de las capas permite tener, a nivel de desarrollo, un código más claro, flexible y reusable.
 
 
