@@ -3,7 +3,7 @@
   * [Introducción](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Introduccion)
   * [Objetivos](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Objetivos-de-la-Propuesta)
   * [Perfil de los Autores](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Perfil-Profesional-de-los-Autores)
-  * [Mapa del Sitio](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Mapa-del-Sitio)
+  * [Mapa del Sitio](https://mvc-wikia.herokuapp.com)
   * [Modelo Vista Controlador](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Modelo-Vista-Controlador-(MVC))
   * [Base de Datos](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Base-de-Datos)
   * [Ciclo de Desarrollo de Software](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Ciclo-de-Desarrollo-de-Software)
