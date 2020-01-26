@@ -63,3 +63,5 @@ select fnc_insert_tasks(nextval('seq_tasks'),2,'Corrección del manual','2020-01
 ```
 
 Como pueden observar, se asigna el valor al campo **id** mediante el llamado a la función **nextval**, que devolverá el siguiente valor que le corresponde a la secuencia **seq_tasks** y al mismo tiempo guarda el valor dentro de esta secuencia, hasta que se invoque nuevamente el llamada a la función **nextval**. Para este caso de estudio, definimos el valor inicial de la secuencia con el valor 0, por lo que al invocarse por primera vez el **nextval('seq_tasks')**, devolverá el valor 1 y guardara este mismo valor 1 en la secuencia.
+
+<img src="https://github.com/E-Rosendo/mvc-manual-dcyt/blob/master/Resources/tasks1.JPG" align="left" />
