@@ -1,4 +1,10 @@
-[Home](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki) » [Prefacio](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/prefacio)
+<a href=https://github.com/E-Rosendo/mvc-manual-dcyt/wiki>Home</a> » <a href=https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/prefacio>Prefacio</a>
+<span>
+</span>
+<span style="float: right">
+<a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Navegar</a>
+</span>
+
 #####
 La Web de hoy es un universo de aplicaciones interconectadas, llenas de fotos, vídeos y contenido interactivo, en el que se relacionan los navegadores y diversas tecnologías para hacer esto posible.
 
