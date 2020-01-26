@@ -6,7 +6,7 @@
 Con la finalidad de mantener coherencia con las ideas expuestas es la descripción del modelo para este caso de estudio, se decidió considerar el registro de tareas, la información registrada en esta lista es guardada en la tabla **tasks** de la base de datos.
 
 
-Para el análisis de la vista usaremos las herramientas de desarrollo de Google Chrome mientras que para su diseño se puede utilizar el editor de código Visual Studio Code, el cual no es limitativo, ya que para este trabajo se puede utilizar un Entorno de desarrollo integrado( PHPStorm, WebStorm) o Website Builders( Pinegrow, CoffeeCup Free HTML Editor, Joomla) .
+Para el análisis de la vista usaremos las herramientas de desarrollo de Google Chrome mientras que para su diseño se puede utilizar el editor de código [Visual Studio Code](https://code.visualstudio.com), el cual no es limitativo, ya que para este trabajo se puede utilizar un Entorno de desarrollo integrado( [PHPStorm](https://www.jetbrains.com/es-es/phpstorm/), [WebStorm](https://www.jetbrains.com/es-es/webstorm/)) o Website Builders( [Pinegrow](https://pinegrow.com), [CoffeeCup Free HTML Editor](https://www.coffeecup.com/free-editor/), [Joomla](https://www.joomla.org)) .
 
 A continuación, se muestra los elementos presentes en esta vista del caso de estudio:
 
