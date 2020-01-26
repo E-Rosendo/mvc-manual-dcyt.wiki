@@ -7,5 +7,5 @@
 <p>Autores:</p>
 Chourio, Carlos D.<br/>
 Garcia, Angelica C.<br/>
-Mendez, Javier A.<br/>
+Méndez, Javier A.<br/>
 Rosendo, Eduardo J.<br/>
