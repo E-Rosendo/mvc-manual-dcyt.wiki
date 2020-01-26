@@ -53,7 +53,7 @@ $body$
 LANGUAGE 'plpgsql' VOLATILE CALLED ON NULL INPUT SECURITY INVOKER;
 
 ```
-En la función que se definió, recibirá como parámetros desde la aplicación los valores para los campos: _**user_id, body, created_at y updated_at**_, mientras que el valor del campo **_id_**, se establecerá de acuerdo al valor que le corresponde y que sera administrado por la secuencia seq_tasks; aquí presentamos como ejemplo el llamado a la función:
+En la función que se definió, recibirá como parámetros desde la aplicación los valores para los campos: _**user_id, body, created_at y updated_at**_, mientras que el valor del campo **_id_**, se establecerá de acuerdo al valor que le corresponde y que sera administrado por la secuencia **seq_tasks**; aquí presentamos como ejemplo el llamado a la función:
 
 ```sql
 
@@ -62,3 +62,4 @@ select fnc_insert_tasks(nextval('seq_tasks'),2,'Corrección del manual','2020-01
 
 ```
 
+Como pueden observar, se asigna el valor al campo **id** mediante el llamado a la función **nextval**, que devolverá el siguiente valor que le corresponde a la secuencia **seq_tasks** y al mismo tiempo guarda el valor dentro de esta secuencia, hasta que se invoque nuevamente el llamada a la función **nextval**. Como definimos el valor inicial de la secuencia con el valor 0, al invocarse por primera vez el **nextval('seq_tasks')**, devolverá el valor 1 y guardara este mismo valor 1 en la secuencia.
