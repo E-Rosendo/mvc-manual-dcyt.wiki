@@ -29,7 +29,7 @@ create sequence seq_tasks minvalue 0 maxvalue 9999999999999999 start 0 cycle;
 
 # **Actualización de Datos**
 
-En este caso de igual manera realizaremos la definición de funciones para la inserción de datos en la tabla tasks, que sera llamada a través del **Controlador **de la aplicación con sus respectivos parámetros para que se realice en su momento el registro de los datos que ingrese el usuario a través de la **Vista**. La definición de nuestra función es la siguiente:
+En este caso de igual manera realizaremos la definición de funciones para la inserción de datos en la tabla **tasks**, que sera llamada a través del **Controlador** de la aplicación con sus respectivos parámetros para que se realice en su momento el registro de los datos que ingrese el usuario a través de la **Vista**. La definición de nuestra función es la siguiente:
 
 ```sql
 CREATE OR REPLACE FUNCTION "fnc_insert_tasks" (bigint, bigint, text,timestamp,timestamp) 
@@ -53,7 +53,7 @@ $body$
 LANGUAGE 'plpgsql' VOLATILE CALLED ON NULL INPUT SECURITY INVOKER;
 
 ```
-En la función que se definió, recibirá como parámetros desde la aplicación los valores para los campos: user_id, body, created_at y updated_at, mientras que el valor del campo id, se establecerá de acuerdo al valor que le corresponde y que sera administrado por la secuencia seq_tasks; aquí presentamos como ejemplo el llamado a la función:
+En la función que se definió, recibirá como parámetros desde la aplicación los valores para los campos: _**user_id, body, created_at y updated_at**_, mientras que el valor del campo **_id_**, se establecerá de acuerdo al valor que le corresponde y que sera administrado por la secuencia seq_tasks; aquí presentamos como ejemplo el llamado a la función:
 
 ```sql
 
