@@ -5,7 +5,7 @@ Para la presente propuesta, hemos considerado los siguientes SGBD:
 <p align="center">
 <table align="left">
   <tr>
-    <th><a href="https://www.postgresql.org/">
+    <th><a href="https://www.postgresql.org/" target="_blank">
       <img src="https://github.com/E-Rosendo/mvc-manual-dcyt/blob/master/Resources/postgresql-logo.png"  width="250" height="200" align="center" />
     </a></th>
     <th><a href="https://www.mysql.com/">
