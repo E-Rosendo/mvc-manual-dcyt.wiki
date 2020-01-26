@@ -9,14 +9,13 @@ En esta ocasión centraremos nuestro caso en la tabla **tasks**, que es la estru
 
 ```sql
 CREATE TABLE tasks (
-	id INTEGER NOT NULL ,
+	id BIGINT NOT NULL ,
 	user_id BIGINT NOT NULL,
 	body TEXT NOT NULL COLLATE pg_catalog."default",
 	created_at TIMESTAMP NULL DEFAULT NULL,
 	updated_at TIMESTAMP NULL DEFAULT NULL,
 	CONSTRAINT pk_id_tasks PRIMARY KEY (id)
 );
-
 create INDEX tasks_user_id_foreign on tasks (user_id);
 
 ```
@@ -33,7 +32,7 @@ create sequence seq_tasks minvalue 0 maxvalue 9999999999999999 start 0 cycle;
 En este caso de igual manera realizaremos la definición de funciones para la inserción de datos en la tabla tasks, que sera llamada a través del **Controlador **de la aplicación con sus respectivos parámetros para que se realice en su momento el registro de los datos que ingrese el usuario a través de la **Vista**. La definición de nuestra función es la siguiente:
 
 ```sql
-CREATE OR REPLACE FUNCTION "fnc_insert_tasks" (integer, bigint, text,timestamp,timestamp) 
+CREATE OR REPLACE FUNCTION "fnc_insert_tasks" (bigint, bigint, text,timestamp,timestamp) 
 RETURNS integer AS
 $body$
 DECLARE
@@ -46,7 +45,7 @@ v_resultado integer;
 BEGIN
 v_resultado:=0;
  INSERT INTO public.tasks ("id",user_id,body,created_at,updated_at)
- VALUES (v_id,user_id,v_body,v_created,v_updated);
+ VALUES (v_id,v_user_id,v_body,v_created,v_updated);
 	GET DIAGNOSTICS v_resultado = ROW_COUNT;
 RETURN v_resultado;
 END;
