@@ -1,5 +1,7 @@
 [Home](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki) » [Casos de Estudio](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Casos-de-Estudio) » [Caso de Estudio 2](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Caso-de-Estudio-2) 
-
+<span style="float: right">
+&emsp; &emsp; &emsp; &emsp; &nbsp; <a href=https://mvc-wikia.herokuapp.com>Navegar al mapa del sitio</a>
+</span>
 
 # SIMS - Sales and Inventory Management System
 Es una versión  demostrativa que se encarga de la administración, venta e inventario, manejando información de: Articulos, Proveedores, Ventas e Inventario.
