@@ -1,4 +1,7 @@
 [Home](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki) » [Casos de Estudio](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Casos-de-Estudio) » [Caso 1. CobraFacilYa](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Caso-de-Estudio-1-CobraFacilYa) » [Controlador](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Caso-de-Estudio-1-Controlador)
+<span style="float: right">
+&emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &nbsp; <a href=https://mvc-wikia.herokuapp.com>Navegar al mapa del sitio</a>
+</span>
 
 Continuando con el análisis del apartado de registro de empresas del caso de estudio, analizaremos el código presente en el archivo *Ctrlr.php* ya que la información recolectada en el formulario presente en la vista se envía para ser procesada por este archivo. A continuación, se muestra un extracto del código presente en este archivo:
 
