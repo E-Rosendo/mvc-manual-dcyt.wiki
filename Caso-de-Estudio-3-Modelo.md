@@ -5,4 +5,18 @@
 
 Para este tercer caso de estudio, usaremos nuevamente  el IDE [PgAdmin 4, Version 4.15](https://www.pgadmin.org/docs/pgadmin4/4.15/index.html), como herramienta para el desarrollo de querys con el DBMS PostgreSQL Versión 12.
 
-* **home_inventory:** Es la tabla que almacena los datos de artículos que poseen existencia.
+En esta ocasión centraremos nuestro caso en la tabla **tasks**, que es la estructura que se encargara del almacenamiento de las tareas definidas en la aplicación, a continuación mostraremos la estructura:
+
+```sql
+CREATE TABLE tasks (
+	id INTEGER NOT NULL ,
+	user_id BIGINT NOT NULL,
+	body TEXT NOT NULL COLLATE pg_catalog."default",
+	created_at TIMESTAMP NULL DEFAULT NULL,
+	updated_at TIMESTAMP NULL DEFAULT NULL,
+	CONSTRAINT pk_id_tasks PRIMARY KEY (id)
+);
+
+create INDEX tasks_user_id_foreign on tasks (user_id);
+
+```
