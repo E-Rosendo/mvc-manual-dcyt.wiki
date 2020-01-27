@@ -107,4 +107,5 @@ Donde podremos observar la actualización en la tabla **tasks**:
 
 <img src="https://github.com/E-Rosendo/mvc-manual-dcyt/blob/master/Resources/tasks3.JPG" align="left" />
 
-
+# **Conclusiones**
+Como pudieron observar, en este caso de estudios, se enfoco la protección de los datos del aplicativo, haciendo uso de las funcionalidades que nos ofrece el DBMS
