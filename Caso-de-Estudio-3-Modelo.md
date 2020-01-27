@@ -68,7 +68,10 @@ Como pueden observar, se asigna el valor al campo **id** mediante el llamado a l
 <img src="https://github.com/E-Rosendo/mvc-manual-dcyt/blob/master/Resources/tasks1.JPG" align="left" />
 
 
-**Actualizacion de Datos**
+
+**Actualización de Datos**
+
+Mostramos la definición de la función **fnc_update_tasks**, para actualizar la tabla **tasks**, cuando se realice el llamado a través del **Controlador**
 
 ```sql
 CREATE OR REPLACE FUNCTION "fnc_update_tasks" (bigint, bigint, text,timestamp,timestamp) 
