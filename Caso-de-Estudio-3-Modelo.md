@@ -99,6 +99,10 @@ Para fines demostrativos realizaremos la simulación del llamado a esta función
 
 ```sql
 select fnc_update_tasks(3,5,'Actualizar funciones de BD','2020-01-18','2020-01-22');
-
 ```
+Donde podremos observar la actualización en la tabla **tasks**:
+
+<img src="https://github.com/E-Rosendo/mvc-manual-dcyt/blob/master/Resources/tasks2.JPG" align="left" />
+<img src="https://github.com/E-Rosendo/mvc-manual-dcyt/blob/master/Resources/tasks3.JPG" align="left" />
+
 
