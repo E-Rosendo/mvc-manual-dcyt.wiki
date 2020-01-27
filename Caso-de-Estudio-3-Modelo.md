@@ -71,7 +71,7 @@ Como pueden observar, se asigna el valor al campo **id** mediante el llamado a l
 
 **Actualización de Datos**
 
-Mostramos la definición de la función **fnc_update_tasks**, para actualizar la tabla **tasks**, cuando se realice el llamado a través del **Controlador**
+Mostramos la definición de la función **fnc_update_tasks**, para actualizar la tabla **tasks**, cuando se realice el llamado desde el **Controlador**
 
 ```sql
 CREATE OR REPLACE FUNCTION "fnc_update_tasks" (bigint, bigint, text,timestamp,timestamp) 
@@ -94,3 +94,11 @@ END;
 $body$
 LANGUAGE 'plpgsql' VOLATILE CALLED ON NULL INPUT SECURITY INVOKER;
 ```
+
+Para fines demostrativos realizaremos la simulación del llamado a esta función:
+
+```sql
+select fnc_update_tasks(3,5,'Actualizar funciones de BD','2020-01-18','2020-01-22');
+
+```
+
