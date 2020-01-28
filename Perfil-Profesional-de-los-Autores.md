@@ -7,7 +7,7 @@
 <img align="left" src="https://github.com/E-Rosendo/mvc-manual-dcyt/blob/master/Resources/avatar-icon-png-8.jpg" height="150" width="150"/>
 
 >**Ingeniero en Informática**, egresado de la UCLA en el año 1995 y con Post-Doctorado de la Universidad “Fermín Toro” - UFT. PhD en Estudios Libres en el Año 2019.
-Entre su experiencia profesional, se desempeña en la actualidad como profesor a tiempo completo en el Decanato de Ciencias y Tecnología de la UCLA, bajo la categoría de agregado, ademas paralelamente ejerce como Director de la empresa **Centro de Computación G&T Sistemas C.A**.
+Entre su experiencia profesional, se desempeña en la actualidad como profesor a tiempo completo en el Decanato de Ciencias y Tecnología de la UCLA, bajo la categoría de asociado, ademas paralelamente ejerce como Director de la empresa **Centro de Computación G&T Sistemas C.A**.
 
 **Dr. Giovanni Torrealba - PhD**
 <br/><br/>
