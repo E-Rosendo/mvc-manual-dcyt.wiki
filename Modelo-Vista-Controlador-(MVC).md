@@ -17,7 +17,7 @@ Al separar la presentación, los datos y la lógica de negocio se tiene una idea
 <img src="https://github.com/E-Rosendo/mvc-manual-dcyt/blob/master/Resources/MVC-Esquema-Detallado.jpg"/>
 </p>
 
-## Recomendaciones ##
+## Conclusiones y/o Recomendaciones ##
 
 En particular se recomienda el uso de este tipo de arquitecturas para el desarrollo de aplicaciones WEB debido a que la aportación más importante de este patrón es la separación de los componentes relacionados a los datos de la aplicación de los componentes de la interfaz de usuario; la separación de las capas permite tener, a nivel de desarrollo, un código más claro, flexible y reusable; al ser un esquema de diseño que que envía comandos al modelo para actualizar su estado y a la vista correspondiente para cambiar su presentación, pero no ser el encargado de manipular los datos ni de generar las salidas se convierte en una pauta interesante en cuanto a seguridad, al llevar al mínimo la probabilidad de corrupción de la información que es un factor importantísimo en la actual era tecnológica.
 
