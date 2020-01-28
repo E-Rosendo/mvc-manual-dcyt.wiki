@@ -156,6 +156,6 @@ Y se observa la actualización de las tablas de despacho **home_transaction**y *
 
 <img src="https://github.com/E-Rosendo/mvc-manual-dcyt/blob/master/Resources/transaction_ld2.JPG"/>
 
-# **Conclusiones**
+# **Sugerencias**
 Como el anterior caso de estudio, quisimos reflejar que se puede lograr la separación de capas, como sugiere MVC, haciendo de igual manera de la aplicación de funcionalidades que nos ofrece el DBMS PostgreSQL, tanto para garantizar la integridad de datos cruciales para la empresa, como se mostró con el uso de triggers para actualizar la tabla de inventario **home_inventory**, cuando se registra un despacho, así como también la manipulación de datos, como en el caso de inserciones de registros en las tablas **home_transaction** y **home_transaction_line_detail** cuando ocurre el registro de un despacho.
 Todo esto es solo una pequeña muestra de lo que podemos lograr a nivel de la base de datos para garantizar la integridad y seguridad de los datos y que pueda traspolarse estas sugerencias mostradas a cualquier DBMS para lograr el mismo objetivo.
