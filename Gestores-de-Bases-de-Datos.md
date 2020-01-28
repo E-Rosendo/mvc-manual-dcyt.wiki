@@ -38,4 +38,4 @@ Para la presente propuesta, hemos considerado los siguientes SGBD:
 </table>
 
 
-Estos SGBD fueron sometidos a una análisis, haciendo uso de la herramienta **FODA**, que nos permita tener una visión clara y objetiva para seleccionar el que se adapte a las necesidades de desarrollo de los casos de estudios presentados y que les permita a ustedes dilucidar el como realizaran la selección de una base de datos en futuros desarrollos de aplicaciones.
+Estos SGBD fueron sometidos a un análisis, haciendo uso de la herramienta **FODA**, la cual permite tener una visión clara y objetiva para seleccionar el que mejor se adapte a las necesidades de desarrollo de los casos de estudios presentados y que les permita a ustedes dilucidar el como realizaran la selección de una base de datos en futuros desarrollos de aplicaciones.
