@@ -8,4 +8,4 @@
 
 Este aplicativo es propiedad de G&T Sistemas C.A. y fue facilitado parcialmente para fines _**estrictamente educativos**_.
 
-Esta aplicación web fue realizada utilizando [PHP](https://www.php.net) para el manejo del backend, [Boostrap](https://getbootstrap.com) para realizar el frontend y [Firebird](https://firebirdsql.org) para la gestion de la base de datos.
+Esta aplicación web fue realizada utilizando [PHP](https://www.php.net) para el manejo del backend, [Boostrap](https://getbootstrap.com) para realizar el frontend y [Firebird](https://firebirdsql.org) para la gestión de la base de datos.
