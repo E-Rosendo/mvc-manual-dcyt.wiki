@@ -44,3 +44,7 @@ El entrenamiento y soporte para el software es de suma importancia y algo que mu
 
 Esta fase confirma la puesta en marcha del software en términos de más eficiencia y menos errores. El software se mantiene de forma temprana actualizando el código en acorde a los cambios que tienen lugar en entornos del usuario o tecnológicos. Esta fase puede que tenga que encarar retos originados por virus ocultos o problemas no identificados del mundo real.
 
+## Conclusiones y/o Recomendaciones ##
+
+Existen diferentes tipos de paradigmas para el desarrollo de software que ayudan al programador a escoger una estrategia para el diseño e implementación del mismo; resulta ser lo más recomendable que antes de comenzar con el desarrollo de cualquier proyecto se defina que tipo de modelo se va a utilizar; cada modelo tiene su propio set de herramientas, métodos y procedimientos, los cuales son expresados de forma clara y alimenta la siguiente etapa, delimitando así el ciclo de vida del desarrollo del software.
+
