@@ -47,3 +47,4 @@ Los frameworks considerados para la comparación se listan a continuación:
   </tr>
 </table>
 
+Estos frameworks utilizados para el desarrollo de las interfaces de usuario ([**Vista**](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Vista)), fueron sometidos a un análisis haciendo uso de la herramienta **FODA**, la cual permite tener una visión clara y objetiva para seleccionar el que mejor se adapte a las necesidades y aplicaciones de cada caso de estudio presentado y que les permita a ustedes lectores tener en primera instancia algunas de las herramientas más modernas e implementadas hoy en día. 
