@@ -5,10 +5,7 @@
 
 ![Esquema MVC](https://miro.medium.com/max/1068/1*stJhKliOuTpX6S2kVuIHNw.png)
 
-Es un patrón utilizado para construir las interfaces de usuario, siendo la aportación más importante de este patrón la separación de los componentes relacionados con los datos de la aplicación de los componentes de la interfaz de usuario. La separación de las capas permite tener, a nivel de desarrollo, un código más claro, flexible y reusable.
-
-
-El patrón de arquitectura MVC (Modelo Vista Controlador) es un patrón que define la organización independiente del [**Modelo**](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Modelo) (Objetos de Negocio), la [**Vista**](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Vista) (interfaz con el usuario u otro sistema) y el [**Controlador**](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Controlador) (controlador del workflow de la aplicación).
+El patrón de arquitectura MVC (Modelo Vista Controlador) es un esquema que define la organización independiente del [**Modelo**](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Modelo) (Objetos de Negocio), la [**Vista**](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Vista) (interfaz con el usuario u otro sistema) y el [**Controlador**](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Controlador) (controlador del workflow de la aplicación). 
 
 <img src="https://github.com/E-Rosendo/mvc-manual-dcyt/blob/master/Resources/MVC-Esquema.jpg"  width="300" height="252" align="left" />
 Este patrón es uno de los más usados, en la actualidad se puede encontrar tanto en pequeños como en grandes sistemas.
@@ -19,3 +16,6 @@ Al separar la presentación, los datos y la lógica de negocio se tiene una idea
 <p align="center">
 <img src="https://github.com/E-Rosendo/mvc-manual-dcyt/blob/master/Resources/MVC-Esquema-Detallado.jpg"/>
 </p>
+
+En particular se recomienda el uso de este tipo de arquitecturas para el desarrollo de aplicaciones WEB debido a que la aportación más importante de este patrón es la separación de los componentes relacionados a los datos de la aplicación de los componentes de la interfaz de usuario; la separación de las capas permite tener, a nivel de desarrollo, un código más claro, flexible y reusable; al ser un esquema de diseño que que envía comandos al modelo para actualizar su estado y a la vista correspondiente para cambiar su presentación, pero no ser el encargado de manipular los datos ni de generar las salidas se convierte en una pauta interesante en cuanto a protección, al llevar al mínimo la probabilidad de corrupción de la información que es un factor importantísimo en la actual era tecnológica.
+
