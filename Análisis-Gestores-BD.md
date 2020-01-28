@@ -30,8 +30,13 @@
 | | **Oportunidades** | **Amenazas** |
 **Análisis Externo** | <ul><li>Actualmente, en nuestros equipos se está imponiendo el uso de las arquitecturas de 64 bits, ya que se están convirtiendo en la norma para los fabricantes y desarrolladores de todo tipo y entorno, es allí en donde Firebird pudiese encontrar una oportunidad; ya que tiene alta funcionalidad y peculiaridades resaltables en esta arquitectura, como gestión de memoria y creación de copias de seguridad</li></ul> | <ul><li>Alta competitividad e innovación</li></ul>
 
-**Conclusiones**
+## Conclusiones y/o Recomendaciones ##
 
-Todos los SGBD mencionados, poseen cualidades y debilidades, la elección por uno de ellos en un proyecto de desarrollo de software, lo determinaran los requerimientos o naturaleza del proyecto y la experiencia que posean cada uno los integrantes del proyecto. 
+De acuerdo al análisis realizado a estos 3 SGBD, se pueden dar las siguientes conclusiones:
 
-Para nuestros casos de estudio, seleccionaremos **PostgreSQL**, por su facilidad y experiencia que poseen los autores de esta propuesta de Metodología, lo que permitirá exponer la versatilidad en el uso de este SGBD en la aplicación del patrón MVC a través de las diversas programaciones de funciones, triggers y demás funcionalidades que son propias de PostgreSQL.
+El que a simple vista ofrece mayores ventajas en cuanto rentabilidad, plataforma de instalación, administración y confiabilidad es PostgreSQL, a pesar que su principal desventaja, es que no posee un soporte como lo tienen los SGBD comerciales, existe bastante documentación en línea y completa como en el caso del site oficial, por lo que es un admin. de base de datos con experiencia en el uso de otro SGBD, puede fácilmente adaptarse e implementar las mismas tareas de administración que se realizan por ejemplo en ORACLE, tales como: Entonación de BD, recreación de índices, generación de respaldos automáticos, entre otras más.
+
+Además con una correcta administración y generación de respaldos oportunos se puede garantizar la disponibilidad de la data en caso de fallos que implique la baja del SGBD (problemas en disco duro, corrupción de la BD). También permite una similitud en el lenguaje de programación PL/PGSQL con el usado en Oracle el PL/SQL, por lo que los desarrollos de Funciones y Stored Procedures son relativamente sencillos, es por ello que en particular fue seleccionado para desarrollar este manual, por supuesto la facilidad y experiencia que poseen los autores de esta propuesta de Metodología, permitió exponer la versatilidad en el uso de este SGBD en la aplicación del patrón MVC a través de las diversas programaciones de funciones, triggers y demás funcionalidades que son propias de PostgreSQL.
+
+Finalmente, ante cualquier proyecto de desarrollo de software, la elección del SGBD la determinarán los requerimientos o naturaleza del proyecto y la experiencia que posean cada uno los integrantes del mismo. 
+
