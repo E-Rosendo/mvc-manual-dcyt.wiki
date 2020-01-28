@@ -31,7 +31,7 @@ Un sistema de gestión de bases de datos `(SGBD)` o DataBase Management System `
 <img src="https://github.com/E-Rosendo/mvc-manual-dcyt/blob/master/Resources/BD2.png"/>
 </p>
 
-## Recomendaciones ##
+## Conclusiones y/o Recomendaciones ##
 
 De acuerdo a lo antes expuesto, es importante que ustedes amigos lectores, comprendan la importancia sobre la elección de un buen **DBMS** que se adapte a las necesidades de la aplicación a desarrollar, sin importar las dimensiones de este, puesto que lo más importante es garantizar la seguridad e integridad de los datos que va a procesar la aplicación, ademas que provea facilidad en el acceso a los datos, que se disponga de soporte en caso de fallas y que permita también una sencilla  administración del gestor.
 
