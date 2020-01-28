@@ -7,4 +7,4 @@
 Es una versión  demostrativa que se encarga de la administración, venta e inventario, manejando información de: Articulos, Proveedores, Ventas e Inventario.
 Esta aplicación fue tomada con **_fines estrictamente educativos_** del repositorio: [https://github.com/kamatyogesh724/sales-and-inventory-management-system](https://github.com/kamatyogesh724/sales-and-inventory-management-system), para mostrarle a los lectores como se aplica la metodologia MVC en este aplicativo.
 
-Esta aplicacion web fue realizada utilizando [Django](https://www.djangoproject.com) para el manejo del backend y [Boostrap](https://getbootstrap.com) para realizar el frontend.
+Esta aplicacion web fue realizada utilizando [Django](https://www.djangoproject.com) para el manejo del backend, [Boostrap](https://getbootstrap.com) para realizar el frontend y [postgreSQL](www.postgresql.org) para la gestión de la base de datos.
