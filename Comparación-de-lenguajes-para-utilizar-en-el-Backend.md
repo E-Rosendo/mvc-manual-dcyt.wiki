@@ -37,3 +37,4 @@ Los lenguajes considerados para la comparación se listan a continuación:
   </tr>
 </table>
 
+Estos frameworks utilizados para el desarrollo del controlador del workflow de la aplicación ([**Controlador**](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Controlador), encargado de gestionar las instrucciones que se reciben, de atenderlas y procesarlas), fueron sometidos a un análisis haciendo uso de la herramienta FODA, la cual permite tener una visión clara y objetiva para seleccionar el que mejor se adapte a las necesidades y aplicaciones de cada caso de estudio presentado en este manual y que les permita a ustedes lectores tener en primera instancia algunas de las herramientas y plataformas más utilizadas en la actualidad.
