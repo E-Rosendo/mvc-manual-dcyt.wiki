@@ -27,4 +27,3 @@
       * [Modelo](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Caso-de-Estudio-3-Modelo)
       * [Vista](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Caso-de-Estudio-3-Vista)
       * [Controlador](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Caso-de-Estudio-3-Controlador)
-  * [Referencias](https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Referencias)
