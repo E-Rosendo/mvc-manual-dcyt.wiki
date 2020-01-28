@@ -17,6 +17,8 @@ Los lenguajes considerados para la comparación se listan a continuación:
     <th><a href="https://golang.org" target="_blank">
       <img src="https://logodix.com/logo/2142689.png" width="150" height="100" />
     </a></th>
+<th><a href="https://www.php.net/" target="_blank">
+      <img src="https://github.com/E-Rosendo/mvc-manual-dcyt/blob/master/Resources/1200px-PHP-logo.svg.png" width="150" height="100" />
   </tr>
   <tr>
     <td align=center>
@@ -32,6 +34,9 @@ Los lenguajes considerados para la comparación se listan a continuación:
     <td align=center>
     <a href="https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Analisis-Backend-Framework">
     Golang
+    <td align=center>
+    <a href="https://github.com/E-Rosendo/mvc-manual-dcyt/wiki/Analisis-Backend-Framework">
+    PHP
     </a>
     </td>
   </tr>
