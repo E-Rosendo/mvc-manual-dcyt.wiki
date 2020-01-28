@@ -107,5 +107,5 @@ Donde podremos observar la actualización en la tabla **tasks**:
 
 <img src="https://github.com/E-Rosendo/mvc-manual-dcyt/blob/master/Resources/tasks3.JPG" align="left" />
 
-# **Conclusiones**
+# **Sugerencias**
 Como pudieron observar, en este caso de estudios, se enfoco la protección de los datos del aplicativo, haciendo uso de las funcionalidades que nos ofrece el DBMS PostgreSQL, dejando del lado de la base de datos todo lo concerniente a la manipulación de los datos, de manera de cumplir con el objetivo que plantea la metodología MVC.
