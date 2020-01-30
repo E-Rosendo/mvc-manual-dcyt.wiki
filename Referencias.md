@@ -24,6 +24,10 @@ A continuación se listan los enlaces consultados para del desarrollo del marco 
 * [**Go(lang)**](https://www.toptal.com/go/4-criticas-al-lenguaje-go)
 * [**Desarrollo de Software**](https://www.tutorialspoint.com/es/software_engineering/software_development_life_cycle.htm)
 * [**Ciclo de vida desarrollo de software**](https://es.wikipedia.org/wiki/Proceso_para_el_desarrollo_de_software#Planificaci%C3%B3n)
+* [**Bootstrap**](https://es.wikipedia.org/wiki/Bootstrap_(framework))
+* [**Frameworks CSS**](https://blog.aulaformativa.com/principales-ventajas-y-desventajas-de-emplear-una-framework-css/)
+* [**Frameworks PHP**](https://www.hostinger.co/tutoriales/mejores-frameworks-php/)
+* [**PHP**](https://es.wikipedia.org/wiki/PHP)
 
 ## Textos consultados
 
